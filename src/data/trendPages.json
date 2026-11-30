@@ -99,19 +99,19 @@
         "reviews": 0
       },
       {
-        "id": "59c3b9cd-9c6f-42e2-b023-e5e42eac0e2e",
-        "asin": "B0DDXS6L6Z",
-        "title": "Wainscoting And Beadboard Styles: Vamos Tile 100-Piece Glossy Wooden Marble Grain ...",
-        "image": "https://m.media-amazon.com/images/I/71-qrGSHlYL._AC_SL1500_.jpg",
+        "id": "cdbc9cdd-1ca2-4d66-a111-7fe59120054c",
+        "asin": "B0G38CYWJ5",
+        "title": "Achieve Chic Wainscoting & Beadboard Styles with Peel and Stick Wood Slats",
+        "image": "https://m.media-amazon.com/images/I/91tnPuzl2ML._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "cdbc9cdd-1ca2-4d66-a111-7fe59120054c",
-        "asin": "B0G38CYWJ5",
-        "title": "Achieve Chic Wainscoting & Beadboard Styles with Peel and Stick Wood Slats",
-        "image": "https://m.media-amazon.com/images/I/91tnPuzl2ML._AC_SL1500_.jpg",
+        "id": "59c3b9cd-9c6f-42e2-b023-e5e42eac0e2e",
+        "asin": "B0DDXS6L6Z",
+        "title": "Wainscoting And Beadboard Styles: Vamos Tile 100-Piece Glossy Wooden Marble Grain ...",
+        "image": "https://m.media-amazon.com/images/I/71-qrGSHlYL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -153,6 +153,15 @@
         "reviews": 0
       },
       {
+        "id": "59d84623-3c10-4573-9a2f-ba5137fc123d",
+        "asin": "B0D46VWV2N",
+        "title": "Small Bathroom Decorating Ideas: Plan Your Peel & Stick Tile",
+        "image": "https://m.media-amazon.com/images/I/81cS8GPv0EL._AC_SL1500_.jpg",
+        "category": "bathroom",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "dd91d75a-4978-41fd-80f2-3adebd996171",
         "asin": "B0FCF84JMR",
         "title": "Cozy Bedroom Makeover: Forest-themed Home Decor with Peel and Stick Wallpaper",
@@ -167,15 +176,6 @@
         "title": "Upgrade Your Gaming Room Setups with Modern 3D Wall Art",
         "image": "https://m.media-amazon.com/images/I/61KZYiefSUL._AC_SL1500_.jpg",
         "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "59d84623-3c10-4573-9a2f-ba5137fc123d",
-        "asin": "B0D46VWV2N",
-        "title": "Small Bathroom Decorating Ideas: Plan Your Peel & Stick Tile",
-        "image": "https://m.media-amazon.com/images/I/81cS8GPv0EL._AC_SL1500_.jpg",
-        "category": "bathroom",
         "rating": 4.5,
         "reviews": 0
       },
@@ -291,15 +291,6 @@
         "reviews": 0
       },
       {
-        "id": "6b007b83-f4d5-4468-a551-36b22a41b46d",
-        "asin": "B0D2ZYXNT3",
-        "title": "Minimalist Cozy Interiors Dream: Soft Taupe Chenille Throw Blanket",
-        "image": "https://m.media-amazon.com/images/I/81ni+OlkDxL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "dd2ac661-399a-40e1-84a6-3ffb7bffa85d",
         "asin": "B0D3MGX5NG",
         "title": "Create Minimalist Cozy Interiors with a Chic Boucle Accent Chair",
@@ -309,19 +300,10 @@
         "reviews": 0
       },
       {
-        "id": "a7dfca0c-2390-4344-b8a0-763606c30089",
-        "asin": "B01JEAKSN0",
-        "title": "BOURINA Beige Throw Blanket for Minimalist Home Decor Sofa Styling",
-        "image": "https://m.media-amazon.com/images/I/71NyvhDfCML._AC_SL1000_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "5a2bc38d-2737-469e-b720-995aaf8abd91",
-        "asin": "B0DZFSHRGJ",
-        "title": "Elevate Minimalist Cozy Interiors with Dimmable Touch Lamp",
-        "image": "https://m.media-amazon.com/images/I/71Jv8UsOktL._AC_SL1500_.jpg",
+        "id": "6b007b83-f4d5-4468-a551-36b22a41b46d",
+        "asin": "B0D2ZYXNT3",
+        "title": "Minimalist Cozy Interiors Dream: Soft Taupe Chenille Throw Blanket",
+        "image": "https://m.media-amazon.com/images/I/81ni+OlkDxL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -345,28 +327,28 @@
         "reviews": 0
       },
       {
-        "id": "4867bafa-bd09-486b-af7c-801833b348bb",
-        "asin": "B0D3V281WP",
-        "title": "Metal Flowers Wall Art Ideas for Cozy Home Decor in a Small Living Room",
-        "image": "https://m.media-amazon.com/images/I/71c6XiR32iL._AC_SL1500_.jpg",
+        "id": "a7dfca0c-2390-4344-b8a0-763606c30089",
+        "asin": "B01JEAKSN0",
+        "title": "BOURINA Beige Throw Blanket for Minimalist Home Decor Sofa Styling",
+        "image": "https://m.media-amazon.com/images/I/71NyvhDfCML._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "dcb8b4c3-3da9-4609-8ff8-b3162c0b8984",
-        "asin": "B0BS9RNJDX",
-        "title": "Boho Greenery Bedroom Ideas: Botanical Wall Art Set of 4 for Rustic Home",
+        "id": "5a2bc38d-2737-469e-b720-995aaf8abd91",
+        "asin": "B0DZFSHRGJ",
+        "title": "Elevate Minimalist Cozy Interiors with Dimmable Touch Lamp",
+        "image": "https://m.media-amazon.com/images/I/71Jv8UsOktL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "249edc5a-7305-482a-b22b-c08c4946a8dc",
+        "asin": "B0C4NYY9Y7",
+        "title": "Couples' Bedroom Ideas: Liswit Framed Boho Wall Art Set of 4 ...",
         "image": "https://m.media-amazon.com/images/I/81ID9fVcsHL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "0e796677-8b11-473d-ab68-edc31e90bc7d",
-        "asin": "B0FX9W9L6F",
-        "title": "Modern Sage Green Framed Botanical Print Set for Bedroom Walls",
-        "image": "https://m.media-amazon.com/images/I/7152nxMxJKL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -381,10 +363,28 @@
         "reviews": 0
       },
       {
-        "id": "622ba038-4d1f-41e3-afe8-8b8d0ad02128",
-        "asin": "B0BMLQK6Y5",
-        "title": "Chic Gold Metal Wall Art Decor: Abstract Lady Line Art for Modern Rooms",
-        "image": "https://m.media-amazon.com/images/I/719NgJkBAwL._AC_SL1500_.jpg",
+        "id": "276a88d6-99a7-408f-ac43-b8f6d9da7d24",
+        "asin": "B0CZL655DF",
+        "title": "Neutral Canvas Wall Art: BINCUE Beige Neutral Canvas Wall Art ...",
+        "image": "https://m.media-amazon.com/images/I/71smc4XQw-L._AC_SL1400_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "17cabc56-5949-42dd-9030-757349f62faa",
+        "asin": "B0FNCSGJVK",
+        "title": "Create a Cozy Reading Nook with a Chic Boucle Accent Chair & Ottoman",
+        "image": "https://m.media-amazon.com/images/I/91vTSlmXsYL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "dcb8b4c3-3da9-4609-8ff8-b3162c0b8984",
+        "asin": "B0BS9RNJDX",
+        "title": "Boho Greenery Bedroom Ideas: Botanical Wall Art Set of 4 for Rustic Home",
+        "image": "https://m.media-amazon.com/images/I/81ID9fVcsHL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -475,19 +475,19 @@
     ],
     "products": [
       {
-        "id": "5d98d901-7478-4026-b189-41dfd9010396",
-        "asin": "B0FGJFSN72",
-        "title": "Create a Reading Nook: LED Lamp for Cozy Reading Chairs",
-        "image": "https://m.media-amazon.com/images/I/71yp0kVYcRL._AC_SL1500_.jpg",
+        "id": "c8638d19-7488-4fd6-842d-3c31d9149620",
+        "asin": "B0DH2FMNFB",
+        "title": "Cozy Reading Chair Nook: Mid-Century Side Table Style",
+        "image": "https://m.media-amazon.com/images/I/71brYn+EGnL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "c8638d19-7488-4fd6-842d-3c31d9149620",
-        "asin": "B0DH2FMNFB",
-        "title": "Cozy Reading Chair Nook: Mid-Century Side Table Style",
-        "image": "https://m.media-amazon.com/images/I/71brYn+EGnL._AC_SL1500_.jpg",
+        "id": "5d98d901-7478-4026-b189-41dfd9010396",
+        "asin": "B0FGJFSN72",
+        "title": "Create a Reading Nook: LED Lamp for Cozy Reading Chairs",
+        "image": "https://m.media-amazon.com/images/I/71yp0kVYcRL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -502,37 +502,19 @@
         "reviews": 0
       },
       {
-        "id": "17cabc56-5949-42dd-9030-757349f62faa",
-        "asin": "B0FNCSGJVK",
-        "title": "Create a Cozy Reading Nook with a Chic Boucle Accent Chair & Ottoman",
-        "image": "https://m.media-amazon.com/images/I/91vTSlmXsYL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "09eb7a9c-4238-4c63-9c59-b89527e9970e",
-        "asin": "B0CXTDRT8K",
-        "title": "Forest-Themed Home Decor: Boho Rattan Arc Floor Lamp for Living Room",
-        "image": "https://m.media-amazon.com/images/I/71UvNJMfJ5L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "9a37dadb-73c2-4a5f-81fc-90e499cc17f2",
-        "asin": "B0136Q33XU",
-        "title": "Adjustable Glass Table: Modern Style for Small Spaces & Versatile Decor",
-        "image": "https://m.media-amazon.com/images/I/51PkoxFlP9L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "8f32d48e-5907-4955-916f-4d824c7283fb",
         "asin": "B0BP23WWTV",
         "title": "Cozy Reading Chairs for a Modern & Relaxing Living Room",
         "image": "https://m.media-amazon.com/images/I/71RYUpXPFdL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "17cabc56-5949-42dd-9030-757349f62faa",
+        "asin": "B0FNCSGJVK",
+        "title": "Create a Cozy Reading Nook with a Chic Boucle Accent Chair & Ottoman",
+        "image": "https://m.media-amazon.com/images/I/91vTSlmXsYL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -547,19 +529,10 @@
         "reviews": 0
       },
       {
-        "id": "dd2ac661-399a-40e1-84a6-3ffb7bffa85d",
-        "asin": "B0D3MGX5NG",
-        "title": "Create Minimalist Cozy Interiors with a Chic Boucle Accent Chair",
-        "image": "https://m.media-amazon.com/images/I/81+bpHJ2Q1L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "c9c1eec3-6d1e-43e8-bcff-9524d22f30f5",
-        "asin": "B0C7KQQ156",
-        "title": "Modern Black Arc Floor Lamp for Living Room | Dimmable & Remote Control",
-        "image": "https://m.media-amazon.com/images/I/71LVqmPNKzL._AC_SL1500_.jpg",
+        "id": "09eb7a9c-4238-4c63-9c59-b89527e9970e",
+        "asin": "B0CXTDRT8K",
+        "title": "Forest-Themed Home Decor: Boho Rattan Arc Floor Lamp for Living Room",
+        "image": "https://m.media-amazon.com/images/I/71UvNJMfJ5L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -569,6 +542,33 @@
         "asin": "B0CDBPD4Q5",
         "title": "Modern Boho Bedroom? Try This Rattan Accent Table!",
         "image": "https://m.media-amazon.com/images/I/71KS9n2n8+L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "e03df6f6-1c0f-4b71-a57f-2dc7355944a5",
+        "asin": "B000W9Y046",
+        "title": "Glass Side Table Living Room: Convenience Concepts Designs2Go 3-Tier Round End Tab...",
+        "image": "https://m.media-amazon.com/images/I/41lwktaXfUL._AC_SL1080_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "805682cc-f3e0-4249-83d3-31671e4d8506",
+        "asin": "B0CKL4RBY3",
+        "title": "Upgrade Your Space: Dimmable LED Floor Lamp for Reading & Ambiance",
+        "image": "https://m.media-amazon.com/images/I/61m0IP+z2jL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "9a37dadb-73c2-4a5f-81fc-90e499cc17f2",
+        "asin": "B0136Q33XU",
+        "title": "Adjustable Glass Table: Modern Style for Small Spaces & Versatile Decor",
+        "image": "https://m.media-amazon.com/images/I/51PkoxFlP9L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -683,15 +683,6 @@
         "reviews": 0
       },
       {
-        "id": "c2da51bf-4fb5-40dc-8951-fbeb3cea9633",
-        "asin": "B0C4F2L233",
-        "title": "Instantly Upgrade Your Space with a 10-Piece Gallery Wall Kit",
-        "image": "https://m.media-amazon.com/images/I/71yFXafScUL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "cfb7c51b-3841-4664-aac2-77f3d496d894",
         "asin": "B0CKVYBQB8",
         "title": "Stunning Modern Gallery Wall Set: 9 Black Frames for Chic Home Decor",
@@ -705,6 +696,15 @@
         "asin": "B0B1J4KW75",
         "title": "Elevate Your Space: Stylish 10-Pc Gallery Wall Frame Set",
         "image": "https://m.media-amazon.com/images/I/71MkqpIbJzL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "c2da51bf-4fb5-40dc-8951-fbeb3cea9633",
+        "asin": "B0C4F2L233",
+        "title": "Instantly Upgrade Your Space with a 10-Piece Gallery Wall Kit",
+        "image": "https://m.media-amazon.com/images/I/71yFXafScUL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -840,19 +840,28 @@
         "reviews": 0
       },
       {
-        "id": "3a52dcc1-a0ff-44c2-8de9-e74498370771",
-        "asin": "B07PGFF7W2",
-        "title": "Corner Entryway Designs: Measure Your Cabinet for a Lazy Susan",
-        "image": "https://m.media-amazon.com/images/I/51vH+Zn3oIL._AC_SL1000_.jpg",
+        "id": "4a0097b2-4929-4003-ae4c-de78bdb2b0e4",
+        "asin": "B0BKFD9VPF",
+        "title": "Declutter with This Sleek Over The Door Hooks Organizer",
+        "image": "https://m.media-amazon.com/images/I/71eLp8GUZzL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "4a0097b2-4929-4003-ae4c-de78bdb2b0e4",
-        "asin": "B0BKFD9VPF",
-        "title": "Declutter with This Sleek Over The Door Hooks Organizer",
-        "image": "https://m.media-amazon.com/images/I/71eLp8GUZzL._AC_SL1500_.jpg",
+        "id": "22ce79fc-5dd0-4d3e-8a19-13d97977f5bb",
+        "asin": "B084JVLK17",
+        "title": "Corner Entryway Designs: Tall Shoe Rack Organizer for Smart Storage",
+        "image": "https://m.media-amazon.com/images/I/711iEZsPSSL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "3a52dcc1-a0ff-44c2-8de9-e74498370771",
+        "asin": "B07PGFF7W2",
+        "title": "Corner Entryway Designs: Measure Your Cabinet for a Lazy Susan",
+        "image": "https://m.media-amazon.com/images/I/51vH+Zn3oIL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -876,38 +885,11 @@
         "reviews": 0
       },
       {
-        "id": "22ce79fc-5dd0-4d3e-8a19-13d97977f5bb",
-        "asin": "B084JVLK17",
-        "title": "Corner Entryway Designs: Tall Shoe Rack Organizer for Smart Storage",
-        "image": "https://m.media-amazon.com/images/I/711iEZsPSSL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "5d9486d9-5394-4723-9683-86cea7f47fec",
         "asin": "B076CSR3PQ",
         "title": "Corner Entryway Designs: Add a Sleek Wall Mail Holder Organizer",
         "image": "https://m.media-amazon.com/images/I/91nHKF9Xr2L._AC_SL1500_.jpg",
         "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "1922d002-9a1c-4cc6-b521-9e1913655e7a",
-        "asin": "B0BLSCY6PR",
-        "title": "Small Bathroom Decorating Ideas: Maximize Storage with Adhesive Caddies",
-        "image": "https://m.media-amazon.com/images/I/81S6FPdEHWL._AC_SL1500_.jpg",
-        "category": "bathroom",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "862e7378-fdf9-41c5-90b6-20753d6f6a59",
-        "asin": "B089YD445C",
-        "title": "Kitchen Christmas Decor Ideas: Measure for Grey Floor Mats",
-        "image": "https://m.media-amazon.com/images/I/813NcA0x9DL._AC_SL1500_.jpg",
-        "category": "kitchen",
         "rating": 4.5,
         "reviews": 0
       },
@@ -921,10 +903,19 @@
         "reviews": 0
       },
       {
-        "id": "7f9daa54-05ea-4e97-9725-802298168585",
-        "asin": "B0B3D42VT3",
-        "title": "Hallway Washable Runner Rug for Kitchen Table Christmas Decor",
-        "image": "https://m.media-amazon.com/images/I/81PH9demuqL._AC_SL1500_.jpg",
+        "id": "862e7378-fdf9-41c5-90b6-20753d6f6a59",
+        "asin": "B089YD445C",
+        "title": "Kitchen Christmas Decor Ideas: Measure for Grey Floor Mats",
+        "image": "https://m.media-amazon.com/images/I/813NcA0x9DL._AC_SL1500_.jpg",
+        "category": "kitchen",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "b64bc0b4-bfe0-4e20-bf44-72c847c57381",
+        "asin": "B07SRV3SN8",
+        "title": "Pipishell Expandable Silverware Organizer for Kitchen Table Christmas Decor",
+        "image": "https://m.media-amazon.com/images/I/81FjOVbngLL._AC_SL1500_.jpg",
         "category": "kitchen",
         "rating": 4.5,
         "reviews": 0
@@ -1022,6 +1013,51 @@
     ],
     "products": [
       {
+        "id": "89088f30-af70-4f9b-abd8-2ad47c1538f4",
+        "asin": "B00R3FTLMI",
+        "title": "Small Bathroom Decorating Ideas: Over-the-Toilet Storage Shelf Checklist",
+        "image": "https://m.media-amazon.com/images/I/61Lm0OqidYL._AC_SL1500_.jpg",
+        "category": "bathroom",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "becb59c5-45ce-4259-b664-fa0c559497eb",
+        "asin": "B07FPQZG6V",
+        "title": "Small Bathroom Decorating Ideas: Cozy Entry Rug Placement",
+        "image": "https://m.media-amazon.com/images/I/71BhYC75D4L._AC_SL1000_.jpg",
+        "category": "bathroom",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "9f58baec-3eea-4fb0-b390-6493b4a6adc8",
+        "asin": "B081682LGJ",
+        "title": "Forest-Themed Home Decor: Battery Operated Willow Lighted Branches",
+        "image": "https://m.media-amazon.com/images/I/71NTo5lOxCL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "edaee355-4797-40d1-92a1-a0a3d7c42eda",
+        "asin": "B0BDR1X6PT",
+        "title": "Chic Modern Ceramic Vase Set for Stylish Shelf Decor",
+        "image": "https://m.media-amazon.com/images/I/71UQuGBkl4L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "697d7524-e3c4-466a-a4d9-7271ab8ec4b5",
+        "asin": "B0CTS8VWZZ",
+        "title": "Transform Your Bathroom with a Sleek Black Arched Mirror",
+        "image": "https://m.media-amazon.com/images/I/81HngsdZEWL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "5241151e-be9e-42d3-9d2e-57c91409dd54",
         "asin": "B09MF72HG3",
         "title": "Forest-themed Home Decor: Measure Up for Your Mushroom Nightlight",
@@ -1040,82 +1076,10 @@
         "reviews": 0
       },
       {
-        "id": "9f58baec-3eea-4fb0-b390-6493b4a6adc8",
-        "asin": "B081682LGJ",
-        "title": "Forest-Themed Home Decor: Battery Operated Willow Lighted Branches",
-        "image": "https://m.media-amazon.com/images/I/71NTo5lOxCL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "535be525-882e-40b5-888d-c297aea605d7",
-        "asin": "B0C5JCRH8W",
-        "title": "Chic Gold Arched Mirror for a Modern Luxe Look",
-        "image": "https://m.media-amazon.com/images/I/81TaAtEX18L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "d45cfc64-d6d2-48ec-a21a-418915fe25e1",
-        "asin": "B0DJH254WZ",
-        "title": "Transform Your Shelves: Lord of the Rings Decorative Bookends for Shelves",
-        "image": "https://m.media-amazon.com/images/I/71S8Wgq4omL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "edaee355-4797-40d1-92a1-a0a3d7c42eda",
-        "asin": "B0BDR1X6PT",
-        "title": "Chic Modern Ceramic Vase Set for Stylish Shelf Decor",
-        "image": "https://m.media-amazon.com/images/I/71UQuGBkl4L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "67fb865b-bd30-4db5-bba6-c471bd54b1a4",
-        "asin": "B0DD6B5Y1Z",
-        "title": "Stylish Rustic Floating Wall Shelves Set of 4 for Any Room",
-        "image": "https://m.media-amazon.com/images/I/815EVWpy+hL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "56a1b735-b605-446f-84da-2e2a99c3b6cb",
-        "asin": "B096HNSRXX",
-        "title": "Dreamy Round Rattan Mirror Aesthetic with Walnut Wood Frame",
-        "image": "https://m.media-amazon.com/images/I/610p8BJwOlL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "058cc930-deb5-4f72-88a5-fe9e818a01d3",
-        "asin": "B0D4537YMT",
-        "title": "Achieve a Modern Look with this White Ceramic Flower Vase",
-        "image": "https://m.media-amazon.com/images/I/61Y4762ZwsL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "dd91d75a-4978-41fd-80f2-3adebd996171",
-        "asin": "B0FCF84JMR",
-        "title": "Cozy Bedroom Makeover: Forest-themed Home Decor with Peel and Stick Wallpaper",
-        "image": "https://m.media-amazon.com/images/I/91OmN2YvB4L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "09eb7a9c-4238-4c63-9c59-b89527e9970e",
-        "asin": "B0CXTDRT8K",
-        "title": "Forest-Themed Home Decor: Boho Rattan Arc Floor Lamp for Living Room",
-        "image": "https://m.media-amazon.com/images/I/71UvNJMfJ5L._AC_SL1500_.jpg",
+        "id": "d69da642-9950-4606-82f2-014754f9bf94",
+        "asin": "B0FV7ZFGGR",
+        "title": "Kohree Outdoor Rug for Forest-themed Home Decor",
+        "image": "https://m.media-amazon.com/images/I/91cOPvxWL0L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1125,6 +1089,33 @@
         "asin": "B0888JVZH4",
         "title": "Create Forest-themed Home Decor: Round Coffee Table Placement",
         "image": "https://m.media-amazon.com/images/I/91tacYay1LL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "5d98d901-7478-4026-b189-41dfd9010396",
+        "asin": "B0FGJFSN72",
+        "title": "Create a Reading Nook: LED Lamp for Cozy Reading Chairs",
+        "image": "https://m.media-amazon.com/images/I/71yp0kVYcRL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "6b59b707-56eb-43ce-bb96-221e5fb1c921",
+        "asin": "B00A0J48N6",
+        "title": "Add Forest-themed Home Decor Charm with Bandit the Raccoon Statue",
+        "image": "https://m.media-amazon.com/images/I/91oy7NNUX0L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "af7b8639-a72d-4efe-a5d2-df0c8ac50183",
+        "asin": "B0BZXNSW5K",
+        "title": "Checklist for Picking a Bedside Table Lamp for Minimalist Home Decor",
+        "image": "https://m.media-amazon.com/images/I/71zreHoOzVL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1215,15 +1206,6 @@
     ],
     "products": [
       {
-        "id": "dd91d75a-4978-41fd-80f2-3adebd996171",
-        "asin": "B0FCF84JMR",
-        "title": "Cozy Bedroom Makeover: Forest-themed Home Decor with Peel and Stick Wallpaper",
-        "image": "https://m.media-amazon.com/images/I/91OmN2YvB4L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "cdbc9cdd-1ca2-4d66-a111-7fe59120054c",
         "asin": "B0G38CYWJ5",
         "title": "Achieve Chic Wainscoting & Beadboard Styles with Peel and Stick Wood Slats",
@@ -1233,10 +1215,28 @@
         "reviews": 0
       },
       {
+        "id": "dd91d75a-4978-41fd-80f2-3adebd996171",
+        "asin": "B0FCF84JMR",
+        "title": "Cozy Bedroom Makeover: Forest-themed Home Decor with Peel and Stick Wallpaper",
+        "image": "https://m.media-amazon.com/images/I/91OmN2YvB4L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "9a01faaa-8457-4706-84b1-118c44107317",
         "asin": "B08FKW9JRM",
         "title": "Art3d Peel and Stick Wallpaper Smoothing Tool Kit for Budget Home Decorating",
         "image": "https://m.media-amazon.com/images/I/61EtMxplMEL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "59c3b9cd-9c6f-42e2-b023-e5e42eac0e2e",
+        "asin": "B0DDXS6L6Z",
+        "title": "Wainscoting And Beadboard Styles: Vamos Tile 100-Piece Glossy Wooden Marble Grain ...",
+        "image": "https://m.media-amazon.com/images/I/71-qrGSHlYL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1260,15 +1260,6 @@
         "reviews": 0
       },
       {
-        "id": "59c3b9cd-9c6f-42e2-b023-e5e42eac0e2e",
-        "asin": "B0DDXS6L6Z",
-        "title": "Wainscoting And Beadboard Styles: Vamos Tile 100-Piece Glossy Wooden Marble Grain ...",
-        "image": "https://m.media-amazon.com/images/I/71-qrGSHlYL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "59d84623-3c10-4573-9a2f-ba5137fc123d",
         "asin": "B0D46VWV2N",
         "title": "Small Bathroom Decorating Ideas: Plan Your Peel & Stick Tile",
@@ -1287,10 +1278,10 @@
         "reviews": 0
       },
       {
-        "id": "6eda675a-07db-4a78-868e-639557a87cf9",
-        "asin": "B0GWHG5RJ6",
-        "title": "Cozy Christmas Wallpaper Ideas with a Soft Sherpa Fleece Throw",
-        "image": "https://m.media-amazon.com/images/I/81QdM9P3+ZL._AC_SL1500_.jpg",
+        "id": "d8ab4560-304b-4a0d-9c30-33ec46861127",
+        "asin": "B0157T1ZK2",
+        "title": "Cozy Christmas Wallpaper Look? Add a Soft Throw Blanket to Your Sofa",
+        "image": "https://m.media-amazon.com/images/I/917qEKD6XpL._AC_SL1500_.jpg",
         "category": "wall-decor",
         "rating": 4.5,
         "reviews": 0
@@ -1305,19 +1296,19 @@
         "reviews": 0
       },
       {
-        "id": "b2012af8-a698-41f8-ba51-b771b43190b3",
-        "asin": "B0DG4QH1CL",
-        "title": "DIY Wainscoting & Beadboard Styles: Easy Peel & Stick Wall Transformation",
-        "image": "https://m.media-amazon.com/images/I/819XtkbbK+L._AC_SL1500_.jpg",
-        "category": "decor",
+        "id": "6eda675a-07db-4a78-868e-639557a87cf9",
+        "asin": "B0GWHG5RJ6",
+        "title": "Cozy Christmas Wallpaper Ideas with a Soft Sherpa Fleece Throw",
+        "image": "https://m.media-amazon.com/images/I/81QdM9P3+ZL._AC_SL1500_.jpg",
+        "category": "wall-decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "d8ab4560-304b-4a0d-9c30-33ec46861127",
-        "asin": "B0157T1ZK2",
-        "title": "Cozy Christmas Wallpaper Look? Add a Soft Throw Blanket to Your Sofa",
-        "image": "https://m.media-amazon.com/images/I/917qEKD6XpL._AC_SL1500_.jpg",
+        "id": "4c07a7c5-7e75-415d-b32d-dd79ec404ffc",
+        "asin": "B08HKXSFNN",
+        "title": "Christmas Wallpaper Ideas and Festive Snowflake Window Clings",
+        "image": "https://m.media-amazon.com/images/I/81rCApbWIBS._AC_SL1500_.jpg",
         "category": "wall-decor",
         "rating": 4.5,
         "reviews": 0
@@ -1409,37 +1400,10 @@
     ],
     "products": [
       {
-        "id": "ec5182b3-66cb-4fff-8a1b-6201b3f9daf4",
-        "asin": "B09MT49KPB",
-        "title": "Forest-themed Home Decor Ideas with Floating Shelves",
-        "image": "https://m.media-amazon.com/images/I/71wAMBunVlL._AC_SL1000_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "dee19260-2599-41e0-b11f-acaf3d62cd2b",
         "asin": "B0BQHV84H6",
         "title": "Corner Entryway Designs with Black Floating Shelves",
         "image": "https://m.media-amazon.com/images/I/71cLbXAateL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "c16e1717-e431-4c36-aa9f-f4fef4f14421",
-        "asin": "B0DZWXJ9VZ",
-        "title": "Southwestern Style Bathrooms: Rustic Floating Shelves for Small Spaces",
-        "image": "https://m.media-amazon.com/images/I/81fvbETTD8L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "a52e7714-57a5-4a58-9991-fd170976438a",
-        "asin": "B0D2PBD39B",
-        "title": "Organize & Decorate: Modern White Floating Shelves Set of 3",
-        "image": "https://m.media-amazon.com/images/I/713mEkKzMBL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1454,19 +1418,28 @@
         "reviews": 0
       },
       {
-        "id": "67fb865b-bd30-4db5-bba6-c471bd54b1a4",
-        "asin": "B0DD6B5Y1Z",
-        "title": "Stylish Rustic Floating Wall Shelves Set of 4 for Any Room",
-        "image": "https://m.media-amazon.com/images/I/815EVWpy+hL._AC_SL1500_.jpg",
+        "id": "f40c941e-0f60-40a9-91e7-9d79c492a7a8",
+        "asin": "B0G58ZJZW3",
+        "title": "Elevate Your Space with Asymmetrical Floating Shelves: Set of 2",
+        "image": "https://m.media-amazon.com/images/I/91gK5dGjygL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "f40c941e-0f60-40a9-91e7-9d79c492a7a8",
-        "asin": "B0G58ZJZW3",
-        "title": "Elevate Your Space with Asymmetrical Floating Shelves: Set of 2",
-        "image": "https://m.media-amazon.com/images/I/91gK5dGjygL._AC_SL1500_.jpg",
+        "id": "a52e7714-57a5-4a58-9991-fd170976438a",
+        "asin": "B0D2PBD39B",
+        "title": "Organize & Decorate: Modern White Floating Shelves Set of 3",
+        "image": "https://m.media-amazon.com/images/I/713mEkKzMBL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "c16e1717-e431-4c36-aa9f-f4fef4f14421",
+        "asin": "B0DZWXJ9VZ",
+        "title": "Southwestern Style Bathrooms: Rustic Floating Shelves for Small Spaces",
+        "image": "https://m.media-amazon.com/images/I/81fvbETTD8L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1481,10 +1454,19 @@
         "reviews": 0
       },
       {
-        "id": "a7dca26e-1441-4c36-944c-13e127415a85",
-        "asin": "B0DL5JVPB6",
-        "title": "Elevate Your Walls with a Stylish Geometric Wall Shelf Set",
-        "image": "https://m.media-amazon.com/images/I/71djUO0wl3L._AC_SL1500_.jpg",
+        "id": "ec5182b3-66cb-4fff-8a1b-6201b3f9daf4",
+        "asin": "B09MT49KPB",
+        "title": "Forest-themed Home Decor Ideas with Floating Shelves",
+        "image": "https://m.media-amazon.com/images/I/71wAMBunVlL._AC_SL1000_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "67fb865b-bd30-4db5-bba6-c471bd54b1a4",
+        "asin": "B0DD6B5Y1Z",
+        "title": "Stylish Rustic Floating Wall Shelves Set of 4 for Any Room",
+        "image": "https://m.media-amazon.com/images/I/815EVWpy+hL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1494,6 +1476,15 @@
         "asin": "B09Q58V8Q7",
         "title": "Industrial Floating Shelf: Industrial Wall Mount Iron Pipe Shelf Shelves Shelving ...",
         "image": "https://m.media-amazon.com/images/I/51NTXLY+4BL._AC_SL1227_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "a7dca26e-1441-4c36-944c-13e127415a85",
+        "asin": "B0DL5JVPB6",
+        "title": "Elevate Your Walls with a Stylish Geometric Wall Shelf Set",
+        "image": "https://m.media-amazon.com/images/I/71djUO0wl3L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1585,6 +1576,15 @@
     ],
     "products": [
       {
+        "id": "e4fc2e27-5f26-4114-a7f3-a368e904b205",
+        "asin": "B0F9X3PC9T",
+        "title": "Couples' Bedroom Ideas: Dimmable Nightstand Lamps for Cozy Spaces",
+        "image": "https://m.media-amazon.com/images/I/71b+uZFjT-L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "58dbfbc5-dc95-44d4-9567-59d1e3c8a8dc",
         "asin": "B0CZMPX2PW",
         "title": "Transform Your Desk: Modern Edge-lit LED Lamp for Home Office Style",
@@ -1594,10 +1594,10 @@
         "reviews": 0
       },
       {
-        "id": "5d98d901-7478-4026-b189-41dfd9010396",
-        "asin": "B0FGJFSN72",
-        "title": "Create a Reading Nook: LED Lamp for Cozy Reading Chairs",
-        "image": "https://m.media-amazon.com/images/I/71yp0kVYcRL._AC_SL1500_.jpg",
+        "id": "68565029-0fa3-4314-bce5-422a2c96ebe9",
+        "asin": "B0BPLFYGQ4",
+        "title": "Glam Touch Crystal Table Lamps Set for Bedroom Nightstands",
+        "image": "https://m.media-amazon.com/images/I/81MHIslBi8L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1621,28 +1621,19 @@
         "reviews": 0
       },
       {
+        "id": "5d98d901-7478-4026-b189-41dfd9010396",
+        "asin": "B0FGJFSN72",
+        "title": "Create a Reading Nook: LED Lamp for Cozy Reading Chairs",
+        "image": "https://m.media-amazon.com/images/I/71yp0kVYcRL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "af7b8639-a72d-4efe-a5d2-df0c8ac50183",
         "asin": "B0BZXNSW5K",
         "title": "Checklist for Picking a Bedside Table Lamp for Minimalist Home Decor",
         "image": "https://m.media-amazon.com/images/I/71zreHoOzVL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "68565029-0fa3-4314-bce5-422a2c96ebe9",
-        "asin": "B0BPLFYGQ4",
-        "title": "Glam Touch Crystal Table Lamps Set for Bedroom Nightstands",
-        "image": "https://m.media-amazon.com/images/I/81MHIslBi8L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "e4fc2e27-5f26-4114-a7f3-a368e904b205",
-        "asin": "B0F9X3PC9T",
-        "title": "Couples' Bedroom Ideas: Dimmable Nightstand Lamps for Cozy Spaces",
-        "image": "https://m.media-amazon.com/images/I/71b+uZFjT-L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1666,19 +1657,19 @@
         "reviews": 0
       },
       {
-        "id": "805682cc-f3e0-4249-83d3-31671e4d8506",
-        "asin": "B0CKL4RBY3",
-        "title": "Upgrade Your Space: Dimmable LED Floor Lamp for Reading & Ambiance",
-        "image": "https://m.media-amazon.com/images/I/61m0IP+z2jL._AC_SL1500_.jpg",
+        "id": "a08d43c7-1ae5-44e1-beab-dfd71df458d3",
+        "asin": "B0D8KFTR11",
+        "title": "Couples' Bedroom Ideas: Dimmable Bedside Touch Lamps",
+        "image": "https://m.media-amazon.com/images/I/71Fnb+fPDHL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "aea01928-5f1f-42bd-8d80-02a4352b198f",
-        "asin": "B0FG7XJWLM",
-        "title": "Minimalist Desk Lamp: CHARYJOD LED Desk Lamp for Office Home Height Adjustable Arc...",
-        "image": "https://m.media-amazon.com/images/I/615Z7oVAWrL._AC_SL1500_.jpg",
+        "id": "805682cc-f3e0-4249-83d3-31671e4d8506",
+        "asin": "B0CKL4RBY3",
+        "title": "Upgrade Your Space: Dimmable LED Floor Lamp for Reading & Ambiance",
+        "image": "https://m.media-amazon.com/images/I/61m0IP+z2jL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1881,24 +1872,6 @@
     ],
     "products": [
       {
-        "id": "e45cbbb0-b48f-4b37-ab4a-6709fbef0917",
-        "asin": "B00YDFLQAG",
-        "title": "Maximize Small Spaces: Apartment Laundry Room Ideas with Tabletop Ironing Board",
-        "image": "https://m.media-amazon.com/images/I/81QRaLg0xQL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "48dd560f-1da3-46a3-85ad-183a09683255",
-        "asin": "B0DRC3286X",
-        "title": "Bedding Set Ideas: Create a Seamless Bedroom Look with a Queen Duvet Cover",
-        "image": "https://m.media-amazon.com/images/I/81SMAvwsy8L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "becb59c5-45ce-4259-b664-fa0c559497eb",
         "asin": "B07FPQZG6V",
         "title": "Small Bathroom Decorating Ideas: Cozy Entry Rug Placement",
@@ -1908,37 +1881,19 @@
         "reviews": 0
       },
       {
-        "id": "f5e04bfa-6832-4758-8947-ecc953502802",
-        "asin": "B0D89V1RX1",
-        "title": "Apartment Laundry Room Ideas: Pick a 2x6 Washable Runner Rug",
-        "image": "https://m.media-amazon.com/images/I/71UddNOmg5L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "44a80841-34dc-4298-bf5f-d94f058b562f",
-        "asin": "B0BRXX2DRD",
-        "title": "Cute Fat Chef Kitchen Decor Rugs: Absorbent & Non-Slip Set of 2",
-        "image": "https://m.media-amazon.com/images/I/71p0JkVN0OL._AC_SL1500_.jpg",
-        "category": "kitchen",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "3d4c641d-71f6-437d-bf7a-b67e6224e213",
-        "asin": "B0D8KGGNGD",
-        "title": "Elevate Your Living Room with a Stylish Neutral Area Rug",
-        "image": "https://m.media-amazon.com/images/I/91GD+XW+97L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "ea6488a9-6ac3-444b-8697-1aacf1272ca0",
         "asin": "B0GGBBLHRT",
         "title": "Couples' Bedroom Ideas: Anchor Your Space with an 8x10 Area Rug",
         "image": "https://m.media-amazon.com/images/I/81X-zJ7JM3L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "6630c3f9-6055-49f5-91f3-93cc58ae4a53",
+        "asin": "B095M36F61",
+        "title": "Upgrade Your Southwestern Style Bathrooms: Small Rug Checklist",
+        "image": "https://m.media-amazon.com/images/I/91N+2szNq1L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -1953,10 +1908,37 @@
         "reviews": 0
       },
       {
-        "id": "6630c3f9-6055-49f5-91f3-93cc58ae4a53",
-        "asin": "B095M36F61",
-        "title": "Upgrade Your Southwestern Style Bathrooms: Small Rug Checklist",
-        "image": "https://m.media-amazon.com/images/I/91N+2szNq1L._AC_SL1500_.jpg",
+        "id": "44a80841-34dc-4298-bf5f-d94f058b562f",
+        "asin": "B0BRXX2DRD",
+        "title": "Cute Fat Chef Kitchen Decor Rugs: Absorbent & Non-Slip Set of 2",
+        "image": "https://m.media-amazon.com/images/I/71p0JkVN0OL._AC_SL1500_.jpg",
+        "category": "kitchen",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "e45cbbb0-b48f-4b37-ab4a-6709fbef0917",
+        "asin": "B00YDFLQAG",
+        "title": "Maximize Small Spaces: Apartment Laundry Room Ideas with Tabletop Ironing Board",
+        "image": "https://m.media-amazon.com/images/I/81QRaLg0xQL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "f5e04bfa-6832-4758-8947-ecc953502802",
+        "asin": "B0D89V1RX1",
+        "title": "Apartment Laundry Room Ideas: Pick a 2x6 Washable Runner Rug",
+        "image": "https://m.media-amazon.com/images/I/71UddNOmg5L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "3d4c641d-71f6-437d-bf7a-b67e6224e213",
+        "asin": "B0D8KGGNGD",
+        "title": "Elevate Your Living Room with a Stylish Neutral Area Rug",
+        "image": "https://m.media-amazon.com/images/I/91GD+XW+97L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -2155,15 +2137,6 @@
     ],
     "products": [
       {
-        "id": "372bc8a5-95c9-431e-9e29-739928f5b756",
-        "asin": "B019C2CWS4",
-        "title": "Warm Welcome with Adorable Fat Chef Kitchen Decor Figurines!",
-        "image": "https://m.media-amazon.com/images/I/617V7Bq--wL._AC_SL1050_.jpg",
-        "category": "kitchen",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "7c339c9c-c0af-4cea-8f04-7855d84d5a8d",
         "asin": "B00BEKYFME",
         "title": "Add Whimsy with Adorable Fat Chef Kitchen Decor Figurine",
@@ -2182,19 +2155,19 @@
         "reviews": 0
       },
       {
-        "id": "906aae67-8d56-48ab-aa0c-1b645c7f1c12",
-        "asin": "B01M23YX3Z",
-        "title": "Elevate Your Kitchen Style with Fat Chef Kitchen Decor Plates",
-        "image": "https://m.media-amazon.com/images/I/41qIOqjfZTL._AC_.jpg",
+        "id": "372bc8a5-95c9-431e-9e29-739928f5b756",
+        "asin": "B019C2CWS4",
+        "title": "Warm Welcome with Adorable Fat Chef Kitchen Decor Figurines!",
+        "image": "https://m.media-amazon.com/images/I/617V7Bq--wL._AC_SL1050_.jpg",
         "category": "kitchen",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "e3174fcf-a478-433b-b619-676e6f58a03a",
-        "asin": "B0C6QQL4FK",
-        "title": "Elevate Your Dining: Italian Fat Chef Kitchen Decor Placemats (Set of 4)",
-        "image": "https://m.media-amazon.com/images/I/819V3ZaT7NL._AC_SL1500_.jpg",
+        "id": "906aae67-8d56-48ab-aa0c-1b645c7f1c12",
+        "asin": "B01M23YX3Z",
+        "title": "Elevate Your Kitchen Style with Fat Chef Kitchen Decor Plates",
+        "image": "https://m.media-amazon.com/images/I/41qIOqjfZTL._AC_.jpg",
         "category": "kitchen",
         "rating": 4.5,
         "reviews": 0
@@ -2213,6 +2186,15 @@
         "asin": "B0BRXX2DRD",
         "title": "Cute Fat Chef Kitchen Decor Rugs: Absorbent & Non-Slip Set of 2",
         "image": "https://m.media-amazon.com/images/I/71p0JkVN0OL._AC_SL1500_.jpg",
+        "category": "kitchen",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "e3174fcf-a478-433b-b619-676e6f58a03a",
+        "asin": "B0C6QQL4FK",
+        "title": "Elevate Your Dining: Italian Fat Chef Kitchen Decor Placemats (Set of 4)",
+        "image": "https://m.media-amazon.com/images/I/819V3ZaT7NL._AC_SL1500_.jpg",
         "category": "kitchen",
         "rating": 4.5,
         "reviews": 0
@@ -2708,6 +2690,33 @@
     ],
     "products": [
       {
+        "id": "241ee12e-35e3-4eb2-9489-5236b173a0d4",
+        "asin": "B0CYBPB6Y4",
+        "title": "Southwestern Style Bathrooms: 3-Light Vanity Light Placement Idea",
+        "image": "https://m.media-amazon.com/images/I/71C2R5rJy9L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "63c27750-0eab-4eb3-99a4-983b38df8d13",
+        "asin": "B0C16KGS79",
+        "title": "Southwestern Style Bathrooms: Toilet Paper Holder with Shelf Rustic Decor",
+        "image": "https://m.media-amazon.com/images/I/71tVulqUT4L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "6630c3f9-6055-49f5-91f3-93cc58ae4a53",
+        "asin": "B095M36F61",
+        "title": "Upgrade Your Southwestern Style Bathrooms: Small Rug Checklist",
+        "image": "https://m.media-amazon.com/images/I/91N+2szNq1L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "492b69d7-b413-4be6-8ad5-1540f27cb81d",
         "asin": "B0GR8MVLZK",
         "title": "Southwestern Style Bathrooms: Measure for VIYYIEA Cactus Desert Art",
@@ -2726,10 +2735,10 @@
         "reviews": 0
       },
       {
-        "id": "c511327d-5b85-41ff-812a-ba20855181d1",
-        "asin": "B0H26B8CC1",
-        "title": "Elevate Your Southwestern Style Bathrooms with Burnt Orange Boho Hand Towels",
-        "image": "https://m.media-amazon.com/images/I/81d3Q+KbclL._AC_SL1500_.jpg",
+        "id": "0611040e-56ba-4b16-9e1d-821db93d8580",
+        "asin": "B07HN1KCZH",
+        "title": "Before You Buy: Talavera Peel & Stick for Southwestern Style Bathrooms",
+        "image": "https://m.media-amazon.com/images/I/81T5zJIKPvL._AC_SL1200_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -2744,10 +2753,10 @@
         "reviews": 0
       },
       {
-        "id": "0611040e-56ba-4b16-9e1d-821db93d8580",
-        "asin": "B07HN1KCZH",
-        "title": "Before You Buy: Talavera Peel & Stick for Southwestern Style Bathrooms",
-        "image": "https://m.media-amazon.com/images/I/81T5zJIKPvL._AC_SL1200_.jpg",
+        "id": "7d842fe1-d522-49bc-899e-2ada5f974adf",
+        "asin": "B09GV8V693",
+        "title": "Southwestern Style Bathrooms: Woven Baskets for Chic Storage",
+        "image": "https://m.media-amazon.com/images/I/71CzykfTDiL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -2762,46 +2771,10 @@
         "reviews": 0
       },
       {
-        "id": "ddb724a3-4c74-4d73-af26-190e5a18a945",
-        "asin": "B07BSSBF5H",
-        "title": "Southwestern Style Bathrooms: Luxe Decor with Oversized Spa Towel",
-        "image": "https://m.media-amazon.com/images/I/81k4Q+rOc0L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "63c27750-0eab-4eb3-99a4-983b38df8d13",
-        "asin": "B0C16KGS79",
-        "title": "Southwestern Style Bathrooms: Toilet Paper Holder with Shelf Rustic Decor",
-        "image": "https://m.media-amazon.com/images/I/71tVulqUT4L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "241ee12e-35e3-4eb2-9489-5236b173a0d4",
-        "asin": "B0CYBPB6Y4",
-        "title": "Southwestern Style Bathrooms: 3-Light Vanity Light Placement Idea",
-        "image": "https://m.media-amazon.com/images/I/71C2R5rJy9L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "6630c3f9-6055-49f5-91f3-93cc58ae4a53",
-        "asin": "B095M36F61",
-        "title": "Upgrade Your Southwestern Style Bathrooms: Small Rug Checklist",
-        "image": "https://m.media-amazon.com/images/I/91N+2szNq1L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "7d842fe1-d522-49bc-899e-2ada5f974adf",
-        "asin": "B09GV8V693",
-        "title": "Southwestern Style Bathrooms: Woven Baskets for Chic Storage",
-        "image": "https://m.media-amazon.com/images/I/71CzykfTDiL._AC_SL1500_.jpg",
+        "id": "c511327d-5b85-41ff-812a-ba20855181d1",
+        "asin": "B0H26B8CC1",
+        "title": "Elevate Your Southwestern Style Bathrooms with Burnt Orange Boho Hand Towels",
+        "image": "https://m.media-amazon.com/images/I/81d3Q+KbclL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -2811,6 +2784,15 @@
         "asin": "B0GTLL2WBV",
         "title": "Southwestern Style Bathrooms: Amber Glass Soap Dispenser Checklist",
         "image": "https://m.media-amazon.com/images/I/81xD52QSoUL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "ddb724a3-4c74-4d73-af26-190e5a18a945",
+        "asin": "B07BSSBF5H",
+        "title": "Southwestern Style Bathrooms: Luxe Decor with Oversized Spa Towel",
+        "image": "https://m.media-amazon.com/images/I/81k4Q+rOc0L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -2895,55 +2877,10 @@
         "reviews": 0
       },
       {
-        "id": "238cd077-1683-4939-bec6-5ad0ba0ccb31",
-        "asin": "B09C6HM41P",
-        "title": "Apartment Laundry Room Ideas: Clear Plastic Storage Bins for Organization",
-        "image": "https://m.media-amazon.com/images/I/81O2O4O5lBL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "76a4c2ac-21be-4633-9ed4-1d7e26a5e234",
-        "asin": "B0B7JGC67R",
-        "title": "Apartment Laundry Room Ideas: Measure Your Space for Large Laundry Baskets",
-        "image": "https://m.media-amazon.com/images/I/71DAS4Em7ZL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "8d743022-fc7b-42f4-8c0b-ef4ef21816a5",
-        "asin": "B07KJCC6RK",
-        "title": "Apartment Laundry Room Ideas: Retractable Clothesline",
-        "image": "https://m.media-amazon.com/images/I/51udd2Fq9WL._AC_SL1022_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "e50265de-6f2a-488b-a968-644b293b554d",
-        "asin": "B0CMZJ65WJ",
-        "title": "Apartment Laundry Room Ideas: Slim Laundry Hamper",
-        "image": "https://m.media-amazon.com/images/I/51qY0g0xUIL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "0a4772d9-c0c3-4eb6-9458-fee0dab4c4f2",
-        "asin": "B0CBWTQLH3",
-        "title": "Smart Apartment Laundry Room Ideas for Organizing Detergent",
-        "image": "https://m.media-amazon.com/images/I/71I1x8mYDbL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "9cf320f4-0331-4962-869c-fdf36ef9704b",
-        "asin": "B0BRTRJGTD",
-        "title": "Apartment Laundry Room Ideas: 4-Section Hamper Sorter Cart",
-        "image": "https://m.media-amazon.com/images/I/81n1wTh2cRL._AC_SL1500_.jpg",
+        "id": "578878b0-162b-45b9-813c-4750b3f747a4",
+        "asin": "B0FCR4HG6Q",
+        "title": "Apartment Laundry Room Ideas: Slim Laundry Basket for Small Spaces",
+        "image": "https://m.media-amazon.com/images/I/71Q+M4b1M8L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -2958,6 +2895,15 @@
         "reviews": 0
       },
       {
+        "id": "8d743022-fc7b-42f4-8c0b-ef4ef21816a5",
+        "asin": "B07KJCC6RK",
+        "title": "Apartment Laundry Room Ideas: Retractable Clothesline",
+        "image": "https://m.media-amazon.com/images/I/51udd2Fq9WL._AC_SL1022_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "6588e3c3-4737-463f-abca-ea32009b3982",
         "asin": "B0C9QC64HV",
         "title": "Apartment Laundry Room Ideas: How to Measure for a 3-Section Laundry Sorter",
@@ -2967,10 +2913,10 @@
         "reviews": 0
       },
       {
-        "id": "4901c2bc-7035-466d-915f-a77a2284a84a",
-        "asin": "B09PRGXY3Y",
-        "title": "Apartment Laundry Room Ideas: How to Measure for an Under Sink Mat",
-        "image": "https://m.media-amazon.com/images/I/719SguKGBSL._AC_SL1500_.jpg",
+        "id": "0a4772d9-c0c3-4eb6-9458-fee0dab4c4f2",
+        "asin": "B0CBWTQLH3",
+        "title": "Smart Apartment Laundry Room Ideas for Organizing Detergent",
+        "image": "https://m.media-amazon.com/images/I/71I1x8mYDbL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -2980,6 +2926,42 @@
         "asin": "B09WT52HKZ",
         "title": "Apartment Laundry Room Ideas: Clothes Sock Drying Hanger with 24 Clips",
         "image": "https://m.media-amazon.com/images/I/61j8q09-siL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "9cf320f4-0331-4962-869c-fdf36ef9704b",
+        "asin": "B0BRTRJGTD",
+        "title": "Apartment Laundry Room Ideas: 4-Section Hamper Sorter Cart",
+        "image": "https://m.media-amazon.com/images/I/81n1wTh2cRL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "238cd077-1683-4939-bec6-5ad0ba0ccb31",
+        "asin": "B09C6HM41P",
+        "title": "Apartment Laundry Room Ideas: Clear Plastic Storage Bins for Organization",
+        "image": "https://m.media-amazon.com/images/I/81O2O4O5lBL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "3879fdc8-d03c-49f0-842b-260bcac8b69c",
+        "asin": "B00P4FUD7G",
+        "title": "Apartment Laundry Room Ideas: Brighten Up with Low-Profile LED Light Fixture",
+        "image": "https://m.media-amazon.com/images/I/511RT-7BzrL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "e50265de-6f2a-488b-a968-644b293b554d",
+        "asin": "B0CMZJ65WJ",
+        "title": "Apartment Laundry Room Ideas: Slim Laundry Hamper",
+        "image": "https://m.media-amazon.com/images/I/51qY0g0xUIL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3060,15 +3042,6 @@
         "reviews": 0
       },
       {
-        "id": "48dd560f-1da3-46a3-85ad-183a09683255",
-        "asin": "B0DRC3286X",
-        "title": "Bedding Set Ideas: Create a Seamless Bedroom Look with a Queen Duvet Cover",
-        "image": "https://m.media-amazon.com/images/I/81SMAvwsy8L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "9a3f20f7-8ac0-4a5c-8ad3-158943bf106a",
         "asin": "B06ZZBVHJ3",
         "title": "Forest Green Fleece Throw Blanket for Bedding Set Ideas",
@@ -3078,19 +3051,10 @@
         "reviews": 0
       },
       {
-        "id": "b453568b-8691-4646-a8ad-43a814713e33",
-        "asin": "B07NYR18X4",
-        "title": "Bedsure 7-Piece Grey Bedding Set Ideas: Before You Buy",
-        "image": "https://m.media-amazon.com/images/I/817TKtr-x5L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "d4958e38-7be1-4b97-b2e1-8a98004b41c7",
-        "asin": "B07S6N5C5P",
-        "title": "Grey Bedding Set Ideas: Measure Your Full/Queen Quilt Fit",
-        "image": "https://m.media-amazon.com/images/I/81j7fsOEGfL._AC_SL1500_.jpg",
+        "id": "48dd560f-1da3-46a3-85ad-183a09683255",
+        "asin": "B0DRC3286X",
+        "title": "Bedding Set Ideas: Create a Seamless Bedroom Look with a Queen Duvet Cover",
+        "image": "https://m.media-amazon.com/images/I/81SMAvwsy8L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3114,24 +3078,6 @@
         "reviews": 0
       },
       {
-        "id": "c70c7790-697b-4616-b2d0-df4d14262a0b",
-        "asin": "B072LPPLGF",
-        "title": "Fresh White Bedding Set Ideas: How to Style Standard Pillow Shams",
-        "image": "https://m.media-amazon.com/images/I/61DUyBKPqHL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "c4d2d467-12b6-4c87-a940-5d1fad3fbf9c",
-        "asin": "B07VDKHLJQ",
-        "title": "Bedding Set Ideas: EDOW Throw Pillow Inserts for Couch Cushion",
-        "image": "https://m.media-amazon.com/images/I/51j6kc4rl7L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "e1f61f44-1a6e-4bd6-9f29-c0a708aa4e77",
         "asin": "B0DDQ3Z34M",
         "title": "Dark Green Floral Bedding Set Ideas: Queen Comforter Buying Checklist",
@@ -3141,10 +3087,37 @@
         "reviews": 0
       },
       {
-        "id": "a2f17b0c-e546-4fb4-9598-78922f347b36",
-        "asin": "B003PWNH4Q",
-        "title": "Elevate Your Bedding Set Ideas: Essential Checklist for a Queen Mattress Protector",
-        "image": "https://m.media-amazon.com/images/I/71zChhoCxsL._AC_SL1000_.jpg",
+        "id": "d4958e38-7be1-4b97-b2e1-8a98004b41c7",
+        "asin": "B07S6N5C5P",
+        "title": "Grey Bedding Set Ideas: Measure Your Full/Queen Quilt Fit",
+        "image": "https://m.media-amazon.com/images/I/81j7fsOEGfL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "b453568b-8691-4646-a8ad-43a814713e33",
+        "asin": "B07NYR18X4",
+        "title": "Bedsure 7-Piece Grey Bedding Set Ideas: Before You Buy",
+        "image": "https://m.media-amazon.com/images/I/817TKtr-x5L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "c70c7790-697b-4616-b2d0-df4d14262a0b",
+        "asin": "B072LPPLGF",
+        "title": "Fresh White Bedding Set Ideas: How to Style Standard Pillow Shams",
+        "image": "https://m.media-amazon.com/images/I/61DUyBKPqHL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "13a2bda5-c0cf-4a46-8b33-9a43e7bb756c",
+        "asin": "B06WWRCZXX",
+        "title": "Dark Grey Queen Size Sheet Set: Bedding Set Ideas for a Modern Bedroom",
+        "image": "https://m.media-amazon.com/images/I/813JS2zoiPL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3154,6 +3127,15 @@
         "asin": "B0DZ1RF3RP",
         "title": "Bedding Set Ideas: SheRest King Quilt Bedding Set - Soft...",
         "image": "https://m.media-amazon.com/images/I/816yAFWzn+L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "a2f17b0c-e546-4fb4-9598-78922f347b36",
+        "asin": "B003PWNH4Q",
+        "title": "Elevate Your Bedding Set Ideas: Essential Checklist for a Queen Mattress Protector",
+        "image": "https://m.media-amazon.com/images/I/71zChhoCxsL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3286,64 +3268,10 @@
         "reviews": 0
       },
       {
-        "id": "e957185d-525f-4c48-bb22-59b98d1e1238",
-        "asin": "B006MIUM20",
-        "title": "Couples' Bedroom Ideas: SmartBase Platform Bed Frame for Underbed Storage",
-        "image": "https://m.media-amazon.com/images/I/71Rn-INoCtL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "60a11268-4c14-47b9-b9c2-97f5d8cde2af",
         "asin": "B0F6574ST3",
         "title": "Couples' Bedroom Ideas: Design a Cozy Reading Nook with an Accent Chair",
         "image": "https://m.media-amazon.com/images/I/51Cb4tCBs3L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "ed7a3ce0-934d-4b74-aa74-48bf2cfe6b2c",
-        "asin": "B0158EQJSY",
-        "title": "Couples' Bedroom Ideas: Cozy Sherpa Throw for Warmth & Style",
-        "image": "https://m.media-amazon.com/images/I/91h2n60bxLL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "1389410e-a404-4f03-aeed-48c6ff67a75a",
-        "asin": "B0DR8J41TG",
-        "title": "Easy Couples' Bedroom Ideas: Place 2 Rectangular White Wall Mirrors",
-        "image": "https://m.media-amazon.com/images/I/71P-5JZUtCL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "964fef2d-28e0-4176-a125-17ad3c4e34f0",
-        "asin": "B0CQT8HSVW",
-        "title": "Couples' Bedroom Ideas: Wireless Gold Wall Sconces for Cozy Ambiance",
-        "image": "https://m.media-amazon.com/images/I/61Dtaa5M08L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "a0613bdc-e434-4260-8de8-237a0a4e3313",
-        "asin": "B0CHJ5WDG2",
-        "title": "Couples' Bedroom Ideas: Farmhouse Nightstands with Charging Station",
-        "image": "https://m.media-amazon.com/images/I/71L5IpAngmL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "a7ae85c5-fd28-4ccf-b3dd-56dff5113cf8",
-        "asin": "B0BRPWXL8L",
-        "title": "WLIVE 8 Drawer Dresser: Couples' Bedroom Ideas & Storage",
-        "image": "https://m.media-amazon.com/images/I/61ssk0UWW7L._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3358,6 +3286,24 @@
         "reviews": 0
       },
       {
+        "id": "e4fc2e27-5f26-4114-a7f3-a368e904b205",
+        "asin": "B0F9X3PC9T",
+        "title": "Couples' Bedroom Ideas: Dimmable Nightstand Lamps for Cozy Spaces",
+        "image": "https://m.media-amazon.com/images/I/71b+uZFjT-L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "ed7a3ce0-934d-4b74-aa74-48bf2cfe6b2c",
+        "asin": "B0158EQJSY",
+        "title": "Couples' Bedroom Ideas: Cozy Sherpa Throw for Warmth & Style",
+        "image": "https://m.media-amazon.com/images/I/91h2n60bxLL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "ddacfbed-4952-43e6-8ad2-b715046355b6",
         "asin": "B0FN7NY7X8",
         "title": "Couples' Bedroom Ideas: Green Floral Cotton Duvet Cover",
@@ -3367,10 +3313,46 @@
         "reviews": 0
       },
       {
+        "id": "964fef2d-28e0-4176-a125-17ad3c4e34f0",
+        "asin": "B0CQT8HSVW",
+        "title": "Couples' Bedroom Ideas: Wireless Gold Wall Sconces for Cozy Ambiance",
+        "image": "https://m.media-amazon.com/images/I/61Dtaa5M08L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "1389410e-a404-4f03-aeed-48c6ff67a75a",
+        "asin": "B0DR8J41TG",
+        "title": "Easy Couples' Bedroom Ideas: Place 2 Rectangular White Wall Mirrors",
+        "image": "https://m.media-amazon.com/images/I/71P-5JZUtCL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "0e68af3b-68d9-4bab-ab3d-bfa7fcdca290",
         "asin": "B01CS31R94",
         "title": "Couples' Bedroom Ideas: Blackout Curtain Sizing Checklist",
         "image": "https://m.media-amazon.com/images/I/61Xsz1yLEML._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "e957185d-525f-4c48-bb22-59b98d1e1238",
+        "asin": "B006MIUM20",
+        "title": "Couples' Bedroom Ideas: SmartBase Platform Bed Frame for Underbed Storage",
+        "image": "https://m.media-amazon.com/images/I/71Rn-INoCtL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "a0613bdc-e434-4260-8de8-237a0a4e3313",
+        "asin": "B0CHJ5WDG2",
+        "title": "Couples' Bedroom Ideas: Farmhouse Nightstands with Charging Station",
+        "image": "https://m.media-amazon.com/images/I/71L5IpAngmL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3437,15 +3419,6 @@
     ],
     "products": [
       {
-        "id": "7e063a79-f260-4e21-b567-5cef9e78591c",
-        "asin": "B07Q2P65ZN",
-        "title": "Crochet Table Decorations: Beige Lace Placemats",
-        "image": "https://m.media-amazon.com/images/I/81-PqaHolpL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "2e5ad03e-e062-4aba-845a-66f4d2768ad3",
         "asin": "B07RQ6VD6N",
         "title": "Charming Crochet Table Decorations for an Inviting Dining Room",
@@ -3455,19 +3428,28 @@
         "reviews": 0
       },
       {
-        "id": "d74a379c-0e17-46cd-9f79-b3014cd4e5ac",
-        "asin": "B0716KSYKS",
-        "title": "Crochet Table Decorations: Measuring for a 33-Inch Square Tablecloth",
-        "image": "https://m.media-amazon.com/images/I/71R7Pd6UiBL._AC_SL1080_.jpg",
+        "id": "62b443b8-802d-43a8-8e2a-8d51c7ac2786",
+        "asin": "B0FCYGS7VT",
+        "title": "Crochet Table Decorations: Beige Woven Farmhouse Table Runner 12x72 Inch",
+        "image": "https://m.media-amazon.com/images/I/91Iberw-sgL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "62b443b8-802d-43a8-8e2a-8d51c7ac2786",
-        "asin": "B0FCYGS7VT",
-        "title": "Crochet Table Decorations: Beige Woven Farmhouse Table Runner 12x72 Inch",
-        "image": "https://m.media-amazon.com/images/I/91Iberw-sgL._AC_SL1500_.jpg",
+        "id": "7e063a79-f260-4e21-b567-5cef9e78591c",
+        "asin": "B07Q2P65ZN",
+        "title": "Crochet Table Decorations: Beige Lace Placemats",
+        "image": "https://m.media-amazon.com/images/I/81-PqaHolpL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "d74a379c-0e17-46cd-9f79-b3014cd4e5ac",
+        "asin": "B0716KSYKS",
+        "title": "Crochet Table Decorations: Measuring for a 33-Inch Square Tablecloth",
+        "image": "https://m.media-amazon.com/images/I/71R7Pd6UiBL._AC_SL1080_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3629,6 +3611,15 @@
     ],
     "products": [
       {
+        "id": "9f58baec-3eea-4fb0-b390-6493b4a6adc8",
+        "asin": "B081682LGJ",
+        "title": "Forest-Themed Home Decor: Battery Operated Willow Lighted Branches",
+        "image": "https://m.media-amazon.com/images/I/71NTo5lOxCL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "0f37c723-d5a1-44ca-ab05-8fd313667738",
         "asin": "B08L5NT1X8",
         "title": "Bamboo Bath Mat for Forest-themed Home Decor & Spa Bathroom",
@@ -3647,19 +3638,37 @@
         "reviews": 0
       },
       {
-        "id": "f3e54cf9-0cb0-42bb-a4f3-571c54d13a7e",
-        "asin": "B0D5HK2KHW",
-        "title": "Forest-themed Home Decor: Where to Place Your Artificial Olive Tree",
-        "image": "https://m.media-amazon.com/images/I/61B8HvkGQ0L._AC_SL1500_.jpg",
+        "id": "73906773-9a2a-4c48-874c-ee950a16b4bd",
+        "asin": "B07D29P5Z1",
+        "title": "Forest-themed Home Decor: Plant Terrarium Checklist Before You Buy",
+        "image": "https://m.media-amazon.com/images/I/71GrAWYYDyL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "0ee4785c-8729-4859-a3a5-9cb795ae6320",
-        "asin": "B01EWBD0PE",
-        "title": "Forest-themed Home Decor: Measuring for 84-Inch Blackout Curtains",
-        "image": "https://m.media-amazon.com/images/I/71Z0o8AGCAL._AC_SL1000_.jpg",
+        "id": "d69da642-9950-4606-82f2-014754f9bf94",
+        "asin": "B0FV7ZFGGR",
+        "title": "Kohree Outdoor Rug for Forest-themed Home Decor",
+        "image": "https://m.media-amazon.com/images/I/91cOPvxWL0L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "5642a861-8b4b-4f27-a135-ad9ae4fdc1e4",
+        "asin": "B0D7ZNGN91",
+        "title": "Forest-themed Home Decor: Cozy Pillow Covers Checklist for Your Living Room",
+        "image": "https://m.media-amazon.com/images/I/819ARk9tjDL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "0e42d3d5-7acf-4606-a3d7-d7aee9f8d3f8",
+        "asin": "B0888JVZH4",
+        "title": "Create Forest-themed Home Decor: Round Coffee Table Placement",
+        "image": "https://m.media-amazon.com/images/I/91tacYay1LL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3683,55 +3692,28 @@
         "reviews": 0
       },
       {
-        "id": "0e42d3d5-7acf-4606-a3d7-d7aee9f8d3f8",
-        "asin": "B0888JVZH4",
-        "title": "Create Forest-themed Home Decor: Round Coffee Table Placement",
-        "image": "https://m.media-amazon.com/images/I/91tacYay1LL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "5642a861-8b4b-4f27-a135-ad9ae4fdc1e4",
-        "asin": "B0D7ZNGN91",
-        "title": "Forest-themed Home Decor: Cozy Pillow Covers Checklist for Your Living Room",
-        "image": "https://m.media-amazon.com/images/I/819ARk9tjDL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "73906773-9a2a-4c48-874c-ee950a16b4bd",
-        "asin": "B07D29P5Z1",
-        "title": "Forest-themed Home Decor: Plant Terrarium Checklist Before You Buy",
-        "image": "https://m.media-amazon.com/images/I/71GrAWYYDyL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "9f58baec-3eea-4fb0-b390-6493b4a6adc8",
-        "asin": "B081682LGJ",
-        "title": "Forest-Themed Home Decor: Battery Operated Willow Lighted Branches",
-        "image": "https://m.media-amazon.com/images/I/71NTo5lOxCL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "d69da642-9950-4606-82f2-014754f9bf94",
-        "asin": "B0FV7ZFGGR",
-        "title": "Kohree Outdoor Rug for Forest-themed Home Decor",
-        "image": "https://m.media-amazon.com/images/I/91cOPvxWL0L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "14acac4b-682d-4772-8275-72810c41a2a6",
         "asin": "B0C8S6JNZF",
         "title": "Forest-themed Home Decor: DIY Reindeer Moss Wall Art Kit Ideas",
         "image": "https://m.media-amazon.com/images/I/81pF3G89a8L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "f3e54cf9-0cb0-42bb-a4f3-571c54d13a7e",
+        "asin": "B0D5HK2KHW",
+        "title": "Forest-themed Home Decor: Where to Place Your Artificial Olive Tree",
+        "image": "https://m.media-amazon.com/images/I/61B8HvkGQ0L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "0ee4785c-8729-4859-a3a5-9cb795ae6320",
+        "asin": "B01EWBD0PE",
+        "title": "Forest-themed Home Decor: Measuring for 84-Inch Blackout Curtains",
+        "image": "https://m.media-amazon.com/images/I/71Z0o8AGCAL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3844,42 +3826,6 @@
     ],
     "products": [
       {
-        "id": "b4d410cc-ba95-4fd5-b811-af5e2cbf3d56",
-        "asin": "B09234GQXV",
-        "title": "Corner Entryway Designs: Bamworld Wood Plant Rack for Entryway",
-        "image": "https://m.media-amazon.com/images/I/91uZi7zRBuL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "21d54ac9-7cd8-4d63-b64b-2bd9d92b7cd9",
-        "asin": "B079KCDNJ3",
-        "title": "Corner Entryway Designs: Mind Reader Umbrella Stand for Organized Entryways",
-        "image": "https://m.media-amazon.com/images/I/81eVW-YFJ5L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "69b20ef6-6ec8-45d3-b3d0-0f26b5f42e16",
-        "asin": "B08BYT42P4",
-        "title": "Corner Entryway Designs: Organizing with a Wooden Coat Rack",
-        "image": "https://m.media-amazon.com/images/I/512MHssRezL._AC_SL1000_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "3a52dcc1-a0ff-44c2-8de9-e74498370771",
-        "asin": "B07PGFF7W2",
-        "title": "Corner Entryway Designs: Measure Your Cabinet for a Lazy Susan",
-        "image": "https://m.media-amazon.com/images/I/51vH+Zn3oIL._AC_SL1000_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "d331acfc-0fc7-4b88-9db4-5621c61b6099",
         "asin": "B0D285W4LG",
         "title": "Corner Entryway Designs: Fit a 5-Shelf Tower Storage Unit Perfectly",
@@ -3898,28 +3844,19 @@
         "reviews": 0
       },
       {
-        "id": "20ed3906-1b9b-4985-ace1-ea75c6a062a2",
-        "asin": "B0B148T94L",
-        "title": "Corner Entryway Designs: Cordless LED Sconces for Flexible Lighting",
-        "image": "https://m.media-amazon.com/images/I/51lhkDpWRLL._AC_SL1500_.jpg",
+        "id": "3a52dcc1-a0ff-44c2-8de9-e74498370771",
+        "asin": "B07PGFF7W2",
+        "title": "Corner Entryway Designs: Measure Your Cabinet for a Lazy Susan",
+        "image": "https://m.media-amazon.com/images/I/51vH+Zn3oIL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "5d9486d9-5394-4723-9683-86cea7f47fec",
-        "asin": "B076CSR3PQ",
-        "title": "Corner Entryway Designs: Add a Sleek Wall Mail Holder Organizer",
-        "image": "https://m.media-amazon.com/images/I/91nHKF9Xr2L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "9da9c5b1-1e42-4fc7-bd3d-fb1748a103ed",
-        "asin": "B099WTN2TR",
-        "title": "Corner Entryway Designs: Govee RGBIC Floor Lamp Basic",
-        "image": "https://m.media-amazon.com/images/I/61Y5alS50HL._AC_SL1500_.jpg",
+        "id": "3d1dc10e-2f8e-4de0-b7d0-a449e59b5e46",
+        "asin": "B09NL1RH4D",
+        "title": "Corner Entryway Designs: Maximize Small Spaces with a Narrow Console Table",
+        "image": "https://m.media-amazon.com/images/I/61Pc5F4Ig5L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -3934,10 +3871,55 @@
         "reviews": 0
       },
       {
-        "id": "3d1dc10e-2f8e-4de0-b7d0-a449e59b5e46",
-        "asin": "B09NL1RH4D",
-        "title": "Corner Entryway Designs: Maximize Small Spaces with a Narrow Console Table",
-        "image": "https://m.media-amazon.com/images/I/61Pc5F4Ig5L._AC_SL1500_.jpg",
+        "id": "20ed3906-1b9b-4985-ace1-ea75c6a062a2",
+        "asin": "B0B148T94L",
+        "title": "Corner Entryway Designs: Cordless LED Sconces for Flexible Lighting",
+        "image": "https://m.media-amazon.com/images/I/51lhkDpWRLL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "9da9c5b1-1e42-4fc7-bd3d-fb1748a103ed",
+        "asin": "B099WTN2TR",
+        "title": "Corner Entryway Designs: Govee RGBIC Floor Lamp Basic",
+        "image": "https://m.media-amazon.com/images/I/61Y5alS50HL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "21d54ac9-7cd8-4d63-b64b-2bd9d92b7cd9",
+        "asin": "B079KCDNJ3",
+        "title": "Corner Entryway Designs: Mind Reader Umbrella Stand for Organized Entryways",
+        "image": "https://m.media-amazon.com/images/I/81eVW-YFJ5L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "5d9486d9-5394-4723-9683-86cea7f47fec",
+        "asin": "B076CSR3PQ",
+        "title": "Corner Entryway Designs: Add a Sleek Wall Mail Holder Organizer",
+        "image": "https://m.media-amazon.com/images/I/91nHKF9Xr2L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "b4d410cc-ba95-4fd5-b811-af5e2cbf3d56",
+        "asin": "B09234GQXV",
+        "title": "Corner Entryway Designs: Bamworld Wood Plant Rack for Entryway",
+        "image": "https://m.media-amazon.com/images/I/91uZi7zRBuL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "69b20ef6-6ec8-45d3-b3d0-0f26b5f42e16",
+        "asin": "B08BYT42P4",
+        "title": "Corner Entryway Designs: Organizing with a Wooden Coat Rack",
+        "image": "https://m.media-amazon.com/images/I/512MHssRezL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4054,10 +4036,10 @@
         "reviews": 0
       },
       {
-        "id": "99325885-1b5b-4f2a-8fed-d0125a84c7b1",
-        "asin": "B0BG8B89BP",
-        "title": "Minimalist Home Decor: Tiita Lazy Chair with Ottoman Comfy R...",
-        "image": "https://m.media-amazon.com/images/I/61lZUO7uEPL._AC_SL1500_.jpg",
+        "id": "7763c1d8-4e66-44bf-8d0f-31420f04e0a2",
+        "asin": "B0CBR8CBRB",
+        "title": "Minimalist Home Decor Ideas: Metal Flower Wall Art for Your Living Room",
+        "image": "https://m.media-amazon.com/images/I/71Vq3ljrF6L._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4072,10 +4054,10 @@
         "reviews": 0
       },
       {
-        "id": "7763c1d8-4e66-44bf-8d0f-31420f04e0a2",
-        "asin": "B0CBR8CBRB",
-        "title": "Minimalist Home Decor Ideas: Metal Flower Wall Art for Your Living Room",
-        "image": "https://m.media-amazon.com/images/I/71Vq3ljrF6L._AC_SL1000_.jpg",
+        "id": "99325885-1b5b-4f2a-8fed-d0125a84c7b1",
+        "asin": "B0BG8B89BP",
+        "title": "Minimalist Home Decor: Tiita Lazy Chair with Ottoman Comfy R...",
+        "image": "https://m.media-amazon.com/images/I/61lZUO7uEPL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4180,19 +4162,19 @@
     ],
     "products": [
       {
-        "id": "4eeba26b-7a01-4731-8835-157dec9906f2",
-        "asin": "B0BJ217KH7",
-        "title": "Cozy Up Your Home with a Beautiful 9ft Handmade Christmas Garland",
-        "image": "https://m.media-amazon.com/images/I/81l24Px0aJL._AC_SL1500_.jpg",
+        "id": "6d64b5d5-f84d-4db1-b448-c52b4e87c456",
+        "asin": "B0FP16QMYR",
+        "title": "Easy Tree Topper Ideas for Burgundy Velvet Bows",
+        "image": "https://m.media-amazon.com/images/I/81AD4L5htmL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "d4714fa2-69d8-4685-b21b-fad7a67b6819",
-        "asin": "B0964MKX2M",
-        "title": "Elegant Gold Christmas Tree Bow Topper for Festive Home Decor",
-        "image": "https://m.media-amazon.com/images/I/71WC-SRxnLL._AC_SL1000_.jpg",
+        "id": "4eeba26b-7a01-4731-8835-157dec9906f2",
+        "asin": "B0BJ217KH7",
+        "title": "Cozy Up Your Home with a Beautiful 9ft Handmade Christmas Garland",
+        "image": "https://m.media-amazon.com/images/I/81l24Px0aJL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4207,19 +4189,28 @@
         "reviews": 0
       },
       {
-        "id": "00e4f93a-7ae1-4cf2-b4d3-d5e457f2ccd4",
-        "asin": "B0D3LTBN3W",
-        "title": "Brighten Your Tree with Whimsical Christmas Ornaments | Red & Green",
-        "image": "https://m.media-amazon.com/images/I/81Yif6M-WEL._AC_SL1500_.jpg",
+        "id": "399fc7bd-9b07-4db8-b2c5-b15cdc6cca63",
+        "asin": "B00LKRMNWK",
+        "title": "Small Porch Christmas Decor Ideas: Pre-Lit Wreath Placement",
+        "image": "https://m.media-amazon.com/images/I/A1z3M6ChOpL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "0cb0230a-9dd1-44ce-b265-ef461d25c8be",
-        "asin": "B07G7YMB9B",
-        "title": "Christmas Chalkboard Ideas: Coogam Stencils for Holiday Art & Decor",
-        "image": "https://m.media-amazon.com/images/I/815iQZgmRdL._AC_SL1500_.jpg",
+        "id": "d4714fa2-69d8-4685-b21b-fad7a67b6819",
+        "asin": "B0964MKX2M",
+        "title": "Elegant Gold Christmas Tree Bow Topper for Festive Home Decor",
+        "image": "https://m.media-amazon.com/images/I/71WC-SRxnLL._AC_SL1000_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "00e4f93a-7ae1-4cf2-b4d3-d5e457f2ccd4",
+        "asin": "B0D3LTBN3W",
+        "title": "Brighten Your Tree with Whimsical Christmas Ornaments | Red & Green",
+        "image": "https://m.media-amazon.com/images/I/81Yif6M-WEL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4234,55 +4225,46 @@
         "reviews": 0
       },
       {
-        "id": "399fc7bd-9b07-4db8-b2c5-b15cdc6cca63",
-        "asin": "B00LKRMNWK",
-        "title": "Small Porch Christmas Decor Ideas: Pre-Lit Wreath Placement",
-        "image": "https://m.media-amazon.com/images/I/A1z3M6ChOpL._AC_SL1500_.jpg",
+        "id": "9ef14d20-964e-46e8-924c-d869f4ca3c0e",
+        "asin": "B00EJ2DFZ2",
+        "title": "9ft Pre-Lit Christmas Garland for Fireplace Christmas Decor Ideas",
+        "image": "https://m.media-amazon.com/images/I/91+k+-z7LuL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "0992fe89-6d73-4bad-b655-45c1a1b9bc2b",
-        "asin": "B01LQQQENS",
-        "title": "Cozy Forest-themed Home Decor: Smokey Pine Garland Mantel Styling",
-        "image": "https://m.media-amazon.com/images/I/81QN3reJb7L._AC_SL1500_.jpg",
+        "id": "8b34aa01-5ea4-474a-a3e9-04cfa056c5c4",
+        "asin": "B001P6D5SC",
+        "title": "Fireplace Christmas Decor Ideas Using MantleClip Stocking Holders",
+        "image": "https://m.media-amazon.com/images/I/612Hl9gnC6L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "d1bc767d-5342-4151-8cb6-bf79de374b99",
-        "asin": "B07XLBYSQ4",
-        "title": "Christmas Coffee Table Decor Tips: Measuring for a Red Linen Runner",
-        "image": "https://m.media-amazon.com/images/I/71RMUxOo86L._AC_SL1000_.jpg",
+        "id": "4db956f1-a552-4402-9c03-a6eff6659131",
+        "asin": "B003DA5I0Q",
+        "title": "tree topper ideas for a classic living room tree display",
+        "image": "https://m.media-amazon.com/images/I/71Ngak24FAL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "bafe729d-9b28-493a-9e40-b031a408ff64",
-        "asin": "B0DHKRJYCR",
-        "title": "Cozy Vintage Christmas Wall Decor for a Festive Front Door Welcome",
-        "image": "https://m.media-amazon.com/images/I/718wR8gfzTL._AC_SL1500_.jpg",
-        "category": "wall-decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "b8bbb27d-c400-48b8-88cd-6c0fb4eafd7b",
-        "asin": "B0CC8HH1F3",
-        "title": "Minimalist Christmas Mantel Decor: Mini Tree with Silver & Pinecone Accents",
-        "image": "https://m.media-amazon.com/images/I/815nvWrYAeL._AC_SL1500_.jpg",
+        "id": "7eac4a84-d844-4993-ad34-d54694b65e23",
+        "asin": "B07H4HHNQK",
+        "title": "Wreath Hanger for Christmas Door Decorations",
+        "image": "https://m.media-amazon.com/images/I/716YqvLQhEL._AC_SL1254_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "1af162cf-795c-4ffd-b194-25cf91e2cf92",
-        "asin": "B07CJ2V1LR",
-        "title": "Christmas Window Lights for Cozy Holiday Decor",
-        "image": "https://m.media-amazon.com/images/I/91Gb9QSnBbL._AC_SL1500_.jpg",
+        "id": "399655ff-6d5e-43b5-aabb-158d49a6fa9f",
+        "asin": "B08LMTKYC6",
+        "title": "50 Count Ornaments for a Festive Tree for Classroom Christmas Decor",
+        "image": "https://m.media-amazon.com/images/I/819aMEB8BwL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4495,15 +4477,6 @@
         "reviews": 0
       },
       {
-        "id": "f66f8ad6-1967-4db8-a887-ffb2b5ba09ef",
-        "asin": "B00MVAE5MG",
-        "title": "Christmas Coffee Table Decor: 3ft Pre-Lit Cedar Mini Tree Checklist",
-        "image": "https://m.media-amazon.com/images/I/71+kIow1jqL._AC_SL1499_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "87ee4985-97dd-4902-b2a5-feb094f55a7e",
         "asin": "B0CL4NCP7L",
         "title": "Best Burgundy Table Runner Length for Christmas Coffee Table Decor",
@@ -4513,10 +4486,10 @@
         "reviews": 0
       },
       {
-        "id": "01ee1452-f331-4658-b7f6-20a6a977f3eb",
-        "asin": "B08WHHHNTZ",
-        "title": "Christmas Coffee Table Decor: Measure Space for Serving Tray",
-        "image": "https://m.media-amazon.com/images/I/81wDjPpIt1L._AC_SL1500_.jpg",
+        "id": "f66f8ad6-1967-4db8-a887-ffb2b5ba09ef",
+        "asin": "B00MVAE5MG",
+        "title": "Christmas Coffee Table Decor: 3ft Pre-Lit Cedar Mini Tree Checklist",
+        "image": "https://m.media-amazon.com/images/I/71+kIow1jqL._AC_SL1499_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4531,10 +4504,37 @@
         "reviews": 0
       },
       {
+        "id": "01ee1452-f331-4658-b7f6-20a6a977f3eb",
+        "asin": "B08WHHHNTZ",
+        "title": "Christmas Coffee Table Decor: Measure Space for Serving Tray",
+        "image": "https://m.media-amazon.com/images/I/81wDjPpIt1L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "705f799b-628b-4c14-8ee9-ada5274f111d",
         "asin": "B0BSXXBFMD",
         "title": "Charming Coffee Table Christmas Decor with Reindeer Figurine",
         "image": "https://m.media-amazon.com/images/I/61PTpcolK1L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "a669adc2-1213-4097-9313-fc1f6fe4d4ce",
+        "asin": "B000KOHG9Y",
+        "title": "Fireside Scented Candle for Christmas Coffee Table Decor Trays",
+        "image": "https://m.media-amazon.com/images/I/51XRdEw2XkL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "395cb245-4f39-46d6-b730-e730f8aad7ad",
+        "asin": "B07DJ2GH2S",
+        "title": "WoodWick Fraser Fir Candle for Coffee Table Christmas Decor",
+        "image": "https://m.media-amazon.com/images/I/71IcVxUlpQL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4549,10 +4549,19 @@
         "reviews": 0
       },
       {
-        "id": "395cb245-4f39-46d6-b730-e730f8aad7ad",
-        "asin": "B07DJ2GH2S",
-        "title": "WoodWick Fraser Fir Candle for Coffee Table Christmas Decor",
-        "image": "https://m.media-amazon.com/images/I/71IcVxUlpQL._AC_SL1500_.jpg",
+        "id": "bad9f118-7f36-4b52-b503-c91cef8c2cbf",
+        "asin": "B0DFW9J25D",
+        "title": "Coffee Table Decor Trays with Mini Christmas Figurines",
+        "image": "https://m.media-amazon.com/images/I/71yYTGKDk3L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "aad26a7d-736c-48b1-b330-5baf80c3c710",
+        "asin": "B09LQB2PR2",
+        "title": "Hanobe Wooden Tray for Christmas Coffee Table Decor",
+        "image": "https://m.media-amazon.com/images/I/81kEd3HXLuL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4658,15 +4667,6 @@
     ],
     "products": [
       {
-        "id": "edea3900-1567-458a-a84b-94a497f9e902",
-        "asin": "B081N895PP",
-        "title": "Christmas Home Screen Cozy Couch Look: Upgrade Your Throw Pillow Inserts",
-        "image": "https://m.media-amazon.com/images/I/61YUOLcZM5L._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "de705111-6c3a-48b5-bfbb-3d3309f89a46",
         "asin": "B076ZRRFD4",
         "title": "Command Clear Mini Light Clips for Christmas Home Screen Decor",
@@ -4689,6 +4689,15 @@
         "asin": "B002YX0GEQ",
         "title": "Cozy Christmas Home Screen: Measure for Your Balsam Fir Candle",
         "image": "https://m.media-amazon.com/images/I/71qs8SKVwBL._AC_SL1200_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "edea3900-1567-458a-a84b-94a497f9e902",
+        "asin": "B081N895PP",
+        "title": "Christmas Home Screen Cozy Couch Look: Upgrade Your Throw Pillow Inserts",
+        "image": "https://m.media-amazon.com/images/I/61YUOLcZM5L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4795,24 +4804,6 @@
     ],
     "products": [
       {
-        "id": "66749fb8-e8b5-4228-97b9-478b4d38e488",
-        "asin": "B0FNLJW859",
-        "title": "Mini Candle Rings for Dorm Christmas Decor Ideas",
-        "image": "https://m.media-amazon.com/images/I/91Xdp9eQ1wL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "34fb1393-c1ba-4f50-9fb1-205745392ff2",
-        "asin": "B0HHRFFQY3",
-        "title": "Dorm Christmas Decor: Measure Your Wall Space for a Bohemian Tapestry",
-        "image": "https://m.media-amazon.com/images/I/81XhBvdVfML._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "5b50c359-84c2-4ff0-9694-b8f413268768",
         "asin": "B013LSNDY2",
         "title": "Dorm Christmas Decor Checklist: Pre-Lit Majestic Fir Mini Tree",
@@ -4831,6 +4822,15 @@
         "reviews": 0
       },
       {
+        "id": "34fb1393-c1ba-4f50-9fb1-205745392ff2",
+        "asin": "B0HHRFFQY3",
+        "title": "Dorm Christmas Decor: Measure Your Wall Space for a Bohemian Tapestry",
+        "image": "https://m.media-amazon.com/images/I/81XhBvdVfML._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "0429301b-fac1-400d-9a74-f09c5857eca8",
         "asin": "B07S3R6MKJ",
         "title": "Dorm Christmas Decor: Before You Buy Fairy Lights Checklist",
@@ -4840,10 +4840,10 @@
         "reviews": 0
       },
       {
-        "id": "21749753-cfce-4559-a986-1bb90fa2a7d5",
-        "asin": "B0771MJHKT",
-        "title": "Coffee Table Christmas Decor: How to Choose a Mini Christmas Tree",
-        "image": "https://m.media-amazon.com/images/I/81UYM+y1O3L._AC_SL1500_.jpg",
+        "id": "66749fb8-e8b5-4228-97b9-478b4d38e488",
+        "asin": "B0FNLJW859",
+        "title": "Mini Candle Rings for Dorm Christmas Decor Ideas",
+        "image": "https://m.media-amazon.com/images/I/91Xdp9eQ1wL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4861,6 +4861,15 @@
         "asin": "B00MVAE5MG",
         "title": "Christmas Coffee Table Decor: 3ft Pre-Lit Cedar Mini Tree Checklist",
         "image": "https://m.media-amazon.com/images/I/71+kIow1jqL._AC_SL1499_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "21749753-cfce-4559-a986-1bb90fa2a7d5",
+        "asin": "B0771MJHKT",
+        "title": "Coffee Table Christmas Decor: How to Choose a Mini Christmas Tree",
+        "image": "https://m.media-amazon.com/images/I/81UYM+y1O3L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -4977,19 +4986,19 @@
         "reviews": 0
       },
       {
-        "id": "5758a170-7433-4b1f-ad8e-b9ac300f794f",
-        "asin": "B07JPYYMLK",
-        "title": "Considering Christmas Wallpaper Ideas? Measure Up for This Vintage Banner!",
-        "image": "https://m.media-amazon.com/images/I/81VvinzPlaL._AC_SL1500_.jpg",
+        "id": "4c07a7c5-7e75-415d-b32d-dd79ec404ffc",
+        "asin": "B08HKXSFNN",
+        "title": "Christmas Wallpaper Ideas and Festive Snowflake Window Clings",
+        "image": "https://m.media-amazon.com/images/I/81rCApbWIBS._AC_SL1500_.jpg",
         "category": "wall-decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "4c07a7c5-7e75-415d-b32d-dd79ec404ffc",
-        "asin": "B08HKXSFNN",
-        "title": "Christmas Wallpaper Ideas and Festive Snowflake Window Clings",
-        "image": "https://m.media-amazon.com/images/I/81rCApbWIBS._AC_SL1500_.jpg",
+        "id": "5758a170-7433-4b1f-ad8e-b9ac300f794f",
+        "asin": "B07JPYYMLK",
+        "title": "Considering Christmas Wallpaper Ideas? Measure Up for This Vintage Banner!",
+        "image": "https://m.media-amazon.com/images/I/81VvinzPlaL._AC_SL1500_.jpg",
         "category": "wall-decor",
         "rating": 4.5,
         "reviews": 0
@@ -5100,10 +5109,10 @@
     ],
     "products": [
       {
-        "id": "4867bafa-bd09-486b-af7c-801833b348bb",
-        "asin": "B0D3V281WP",
-        "title": "Metal Flowers Wall Art Ideas for Cozy Home Decor in a Small Living Room",
-        "image": "https://m.media-amazon.com/images/I/71c6XiR32iL._AC_SL1500_.jpg",
+        "id": "4a7aac0c-c96d-444e-afe4-6ddbb961b7bf",
+        "asin": "B0BFCY4KNZ",
+        "title": "Cozy Home Decor Ideas for Styling a Throw Blanket on Your Sofa",
+        "image": "https://m.media-amazon.com/images/I/81Lb2UZsa7L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -5118,10 +5127,10 @@
         "reviews": 0
       },
       {
-        "id": "4a7aac0c-c96d-444e-afe4-6ddbb961b7bf",
-        "asin": "B0BFCY4KNZ",
-        "title": "Cozy Home Decor Ideas for Styling a Throw Blanket on Your Sofa",
-        "image": "https://m.media-amazon.com/images/I/81Lb2UZsa7L._AC_SL1500_.jpg",
+        "id": "4867bafa-bd09-486b-af7c-801833b348bb",
+        "asin": "B0D3V281WP",
+        "title": "Metal Flowers Wall Art Ideas for Cozy Home Decor in a Small Living Room",
+        "image": "https://m.media-amazon.com/images/I/71c6XiR32iL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -5243,28 +5252,10 @@
     ],
     "products": [
       {
-        "id": "1af162cf-795c-4ffd-b194-25cf91e2cf92",
-        "asin": "B07CJ2V1LR",
-        "title": "Christmas Window Lights for Cozy Holiday Decor",
-        "image": "https://m.media-amazon.com/images/I/91Gb9QSnBbL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
         "id": "53c56eb6-9520-4517-885c-dbdacf07a360",
         "asin": "B07FSLWPRB",
         "title": "Star String Lights for Festive Christmas Window Decor Ideas",
         "image": "https://m.media-amazon.com/images/I/7103UvjJ1eL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "33c67256-2693-4b86-acaa-790e5fc4d29e",
-        "asin": "B07YHPRWSF",
-        "title": "How to Choose for Christmas Window Lights with Flameless Taper Candles",
-        "image": "https://m.media-amazon.com/images/I/51GXYOeSQcL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -5279,19 +5270,19 @@
         "reviews": 0
       },
       {
-        "id": "ecad8e81-99f6-4a76-b54c-ee4eb8220971",
-        "asin": "B07G5L1L8V",
-        "title": "Battery Operated Christmas Window Lights for a Festive Dining Room",
-        "image": "https://m.media-amazon.com/images/I/71CizK8b5LL._AC_SL1000_.jpg",
+        "id": "1af162cf-795c-4ffd-b194-25cf91e2cf92",
+        "asin": "B07CJ2V1LR",
+        "title": "Christmas Window Lights for Cozy Holiday Decor",
+        "image": "https://m.media-amazon.com/images/I/91Gb9QSnBbL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "0b64fc85-fdef-479c-8b9d-1253b8b9b23b",
-        "asin": "B07RP5ZR8M",
-        "title": "Christmas Window Lights Projector for Festive Home Displays",
-        "image": "https://m.media-amazon.com/images/I/81zCWe1o2IL._AC_SL1254_.jpg",
+        "id": "33c67256-2693-4b86-acaa-790e5fc4d29e",
+        "asin": "B07YHPRWSF",
+        "title": "How to Choose for Christmas Window Lights with Flameless Taper Candles",
+        "image": "https://m.media-amazon.com/images/I/51GXYOeSQcL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -5310,6 +5301,24 @@
         "asin": "B0B4518KC2",
         "title": "Northern Galaxy Light Projector for Magical Christmas Window Lights",
         "image": "https://m.media-amazon.com/images/I/81q7oy6dBFL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "0b64fc85-fdef-479c-8b9d-1253b8b9b23b",
+        "asin": "B07RP5ZR8M",
+        "title": "Christmas Window Lights Projector for Festive Home Displays",
+        "image": "https://m.media-amazon.com/images/I/81zCWe1o2IL._AC_SL1254_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "ecad8e81-99f6-4a76-b54c-ee4eb8220971",
+        "asin": "B07G5L1L8V",
+        "title": "Battery Operated Christmas Window Lights for a Festive Dining Room",
+        "image": "https://m.media-amazon.com/images/I/71CizK8b5LL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -5436,19 +5445,19 @@
         "reviews": 0
       },
       {
-        "id": "7f5bd130-a1a5-422f-ae52-e0f4bd979246",
-        "asin": "B0C1P1XWCT",
-        "title": "Vintage Entryway Furniture: Measure for Your Narrow Console Table",
-        "image": "https://m.media-amazon.com/images/I/81lQAEtCybL._AC_SL1500_.jpg",
+        "id": "c6ed2dbc-2f27-4284-9347-72bd57cf2f24",
+        "asin": "B07SSWHJJ2",
+        "title": "Shoe Rack Bench for a Perfect Fit for Vintage Entryway Furniture",
+        "image": "https://m.media-amazon.com/images/I/71wzqn0w0BL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "c6ed2dbc-2f27-4284-9347-72bd57cf2f24",
-        "asin": "B07SSWHJJ2",
-        "title": "Shoe Rack Bench for a Perfect Fit for Vintage Entryway Furniture",
-        "image": "https://m.media-amazon.com/images/I/71wzqn0w0BL._AC_SL1500_.jpg",
+        "id": "7f5bd130-a1a5-422f-ae52-e0f4bd979246",
+        "asin": "B0C1P1XWCT",
+        "title": "Vintage Entryway Furniture: Measure for Your Narrow Console Table",
+        "image": "https://m.media-amazon.com/images/I/81lQAEtCybL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -5688,19 +5697,19 @@
         "reviews": 0
       },
       {
-        "id": "191a09bf-9699-4c19-a869-03a703f5344c",
-        "asin": "B0BDF8CVBN",
-        "title": "Kitchen Christmas Decor Ideas: Under Cabinet Lighting Setup",
-        "image": "https://m.media-amazon.com/images/I/61x62WLGvNL._AC_SL1500_.jpg",
+        "id": "4926b06f-a102-4866-b6df-2b3c21bfd292",
+        "asin": "B08KXKVT4K",
+        "title": "Clear Plastic Drawer Organizers for a tidy kitchen table Christmas decor display",
+        "image": "https://m.media-amazon.com/images/I/81yj+PUYVxL._AC_SL1500_.jpg",
         "category": "kitchen",
         "rating": 4.5,
         "reviews": 0
       },
       {
-        "id": "4926b06f-a102-4866-b6df-2b3c21bfd292",
-        "asin": "B08KXKVT4K",
-        "title": "Clear Plastic Drawer Organizers for a tidy kitchen table Christmas decor display",
-        "image": "https://m.media-amazon.com/images/I/81yj+PUYVxL._AC_SL1500_.jpg",
+        "id": "191a09bf-9699-4c19-a869-03a703f5344c",
+        "asin": "B0BDF8CVBN",
+        "title": "Kitchen Christmas Decor Ideas: Under Cabinet Lighting Setup",
+        "image": "https://m.media-amazon.com/images/I/61x62WLGvNL._AC_SL1500_.jpg",
         "category": "kitchen",
         "rating": 4.5,
         "reviews": 0
@@ -5804,14 +5813,415 @@
       }
     ],
     "asins": [
-      "B089BXG3GR"
+      "B089BXG3GR",
+      "B09LQB2PR2",
+      "B0DFW9J25D",
+      "B000KOHG9Y"
     ],
     "products": [
+      {
+        "id": "a669adc2-1213-4097-9313-fc1f6fe4d4ce",
+        "asin": "B000KOHG9Y",
+        "title": "Fireside Scented Candle for Christmas Coffee Table Decor Trays",
+        "image": "https://m.media-amazon.com/images/I/51XRdEw2XkL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "bad9f118-7f36-4b52-b503-c91cef8c2cbf",
+        "asin": "B0DFW9J25D",
+        "title": "Coffee Table Decor Trays with Mini Christmas Figurines",
+        "image": "https://m.media-amazon.com/images/I/71yYTGKDk3L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "aad26a7d-736c-48b1-b330-5baf80c3c710",
+        "asin": "B09LQB2PR2",
+        "title": "Hanobe Wooden Tray for Christmas Coffee Table Decor",
+        "image": "https://m.media-amazon.com/images/I/81kEd3HXLuL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
       {
         "id": "b9d5f7a4-8013-4d68-9b22-87ca226d6f74",
         "asin": "B089BXG3GR",
         "title": "ANDALUCA Holiday Red, White & Green Decorative Vase & Bowl Filler Bag with Orbs, Balls (Green)",
         "image": "https://m.media-amazon.com/images/I/71-0KaZU-GL._AC_SL1000_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      }
+    ]
+  },
+  {
+    "title": "Thanksgiving Tablescapes: Affordable Decor Ideas",
+    "seoTitle": "Thanksgiving Tablescapes: Budget-Friendly Decor on Amazon",
+    "metaDescription": "Create a beautiful Thanksgiving tablescape without overspending. Discover budget-friendly Amazon finds for runners, placemats, napkin rings, and centerpieces.",
+    "intro": "Start by measuring your table length and width to ensure runners and placemats fit correctly. Consider your dining room's existing color scheme to select harmonious decor elements. The centerpiece, runner, and individual place settings should combine to create a cohesive and inviting look.",
+    "searchIntent": "Thanksgiving table decor, fall table settings, harvest dinnerware",
+    "discoverAngle": "Warm and inviting autumn dining",
+    "matchTerms": [
+      "thanksgiving tablescapes",
+      "fall table runner",
+      "harvest placemat set",
+      "pumpkin napkin rings",
+      "autumn centerpiece vase"
+    ],
+    "productAngles": [
+      "Table runners",
+      "Placemat sets",
+      "Napkin rings",
+      "Centerpiece vases",
+      "Decorative napkins",
+      "Pillar candles"
+    ],
+    "buyingTips": [
+      "Measure your table's length and width to choose a runner and placemats that fit appropriately.",
+      "Select materials like cotton or linen for placemats and runners for easy machine washing.",
+      "Check if napkin rings are wide enough to accommodate your chosen cloth napkins.",
+      "Ensure any centerpiece vase is stable and won't obstruct guest conversation across the table."
+    ],
+    "faq": [
+      {
+        "question": "How do I choose the right size table runner?",
+        "answer": "A table runner should typically hang 6-12 inches over each end of your table, so measure your table length and add 12-24 inches to find the ideal runner length."
+      },
+      {
+        "question": "What materials are best for Thanksgiving placemats?",
+        "answer": "Look for durable and easy-to-clean materials like cotton, linen, or even woven vinyl for practical use during a holiday meal."
+      },
+      {
+        "question": "How can I make my centerpiece budget-friendly?",
+        "answer": "Use natural elements like small gourds, pinecones, or autumn leaves collected from outside, combined with a simple vase and candles."
+      },
+      {
+        "question": "How can I safely remove wax spills from my fabric table runner or placemats?",
+        "answer": "First, allow the wax to completely harden; avoid scraping soft wax, as this can spread the stain. Once hard, gently chip away as much solid wax as possible using a dull knife or credit card. Place a paper bag or several layers of paper towels over the remaining wax, then iron over the paper with a warm iron. The heat will melt the wax, and the paper will absorb it. Repeat with fresh paper until the wax is gone, then wash the fabric according to its care instructions."
+      },
+      {
+        "question": "Are battery-operated pillar candles a suitable alternative to traditional wax candles for a Thanksgiving tablescape?",
+        "answer": "Absolutely, battery-operated pillar candles are an excellent and safe alternative, especially for tables with children or pets, or if you prefer not to worry about open flames. Modern LED candles often feature realistic flickering effects and can be controlled with timers, offering convenience and peace of mind. They eliminate the risk of wax spills and fire hazards, while still providing a warm, inviting glow that enhances the festive atmosphere of your holiday table."
+      },
+      {
+        "question": "What is the best way to store my cloth napkins and table runner to prevent wrinkles and maintain their quality?",
+        "answer": "To minimize wrinkles, ensure your linens are clean and completely dry before storing. For table runners and larger napkins, fold them neatly and then roll them around a cardboard tube (like from paper towels or wrapping paper) to prevent sharp creases. For smaller napkins, fold them flat and stack them smoothly. Store linens in a cool, dry, dark place, away from direct sunlight, in breathable fabric bags or acid-free tissue paper to protect them from dust and discoloration."
+      }
+    ],
+    "slug": "thanksgiving-tablescapes",
+    "eyebrow": "Home decor buying guide",
+    "priority": "P1",
+    "sections": [
+      {
+        "heading": "Choosing the Right Thanksgiving Decor Essentials",
+        "paragraphs": [
+          "When selecting a table runner, choose durable cotton or elegant linen for a classic look, or textured burlap for rustic charm. Polyester blends resist wrinkles. For a 36-40 inch wide table, runners are typically 12-18 inches wide. Allow a 6-12 inch overhang on each end, adding 12-24 inches to your table's length. Always check product descriptions for dimensions and care instructions.",
+          "Placemats define each guest's space and protect your table. Materials include woven cotton, natural jute, or easy-wipe vinyl. Rectangular placemats, often 12x18 inches, are versatile; round options soften square tables. Ensure they fit without overlapping. Look for machine washable or easily spot-cleaned sets, which are practical for holiday meals.",
+          "Napkin rings add a polished finish to your place settings. They come in metal, wood, woven fibers, or fabric. Crucially, ensure the inner diameter is wide enough for your chosen cloth napkins, especially thicker linen or elaborate folds. An inner diameter of 1.5 to 2 inches suits most standard napkins. Always verify dimensions in the product listing to prevent disappointment.",
+          "A well-chosen vase anchors your centerpiece. Glass offers versatility, ceramic provides a rustic feel, and metal adds a modern touch. For seated dining, the filled centerpiece should be under 10-12 inches to avoid obstructing conversation. Ensure a wide, stable base to prevent tipping. Check the opening size to match your desired floral or filler elements.",
+          "Cloth napkins elevate your holiday table. Opt for soft cotton, luxurious linen, or durable polyester blends. Standard sizes range from 18x18 to 20x20 inches, allowing for various folds. Choose colors complementing your runner and placemats, like warm earth tones or deep reds. Many are machine washable; consult care tags to maintain quality and color vibrancy.",
+          "Pillar candles create a warm, inviting glow. Diameters typically range 2-4 inches, heights 3-9 inches. For dining, unscented candles are preferred to avoid clashing with food aromas. Always use sturdy, non-flammable holders that fit snugly to prevent tipping and contain wax drips. Group different heights for visual interest, placing them safely away from flammable decor."
+        ]
+      },
+      {
+        "heading": "Smart Planning for a Seamless Tablescape",
+        "paragraphs": [
+          "Beyond overall table length and width, consider your guest count to determine placemat needs and space per setting. For runners, aim for a 6-12 inch overhang on each end, adding 12-24 inches to your table's total length. Ensure placemats (typically 12x18 inches) fit comfortably without overlapping or hanging, leaving room for plates and cutlery.",
+          "Establish a cohesive color palette before purchasing any decor. Choose two to three main colors, such as deep cranberry, burnt orange, or olive green, plus a metallic accent like gold or copper. This intentional selection ensures all your elements work together seamlessly. Consider existing dining room decor to complement the overall aesthetic of your space.",
+          "Thoughtful layering adds richness and dimension to your table. Begin with a table runner positioned centrally. Next, place your placemats with even spacing. Then, add dinner plates, followed by folded napkins with their rings. This systematic approach builds visual interest from bottom up, creating an inviting presentation. Layering also defines place settings and protects your table.",
+          "When incorporating pillar candles, the right holders are paramount for both safety and aesthetics. Choose non-flammable materials like metal, glass, or ceramic. Ensure the holder's base is wide and stable, preventing accidental tipping. The holder should fit your pillar candle snugly, minimizing movement and containing wax drips. This protects your table linens and prevents fire hazards."
+        ]
+      },
+      {
+        "heading": "Creative Styling for Your Holiday Table",
+        "paragraphs": [
+          "Your centerpiece is the focal point. Instead of a single item, consider a dynamic arrangement: a main vase with seasonal foliage or faux flowers flanked by pillar candles of varying heights. Scatter small, natural elements like mini gourds, acorns, or polished river stones around the base. Ensure the arrangement keeps the tallest elements under 10-12 inches for easy conversation.",
+          "Beyond simply sliding a napkin into a ring, explore simple folding techniques to add elegance. A classic rectangular fold, a crisp fan fold, or even a simple roll can transform a basic napkin into a decorative element. Position the napkin on top of the plate or to the left, allowing the napkin ring to be a subtle accent. This small detail elevates your table setting without extra purchases.",
+          "Infuse your tablescape with unique elements that reflect your style or family traditions. Consider creating simple, handwritten place cards using craft paper and a metallic pen for a personal touch. Gather natural elements like colorful autumn leaves, small pinecones, or dried wheat stalks from your surroundings to scatter along the runner. These free, organic additions bring authenticity and warmth.",
+          "Pillar candles are excellent for creating a soft, inviting ambiance. Arrange them strategically along the runner in sturdy holders, ensuring they are placed away from any flammable materials like dried leaves or fabric. Use candles of different heights to create visual interest. The warm, flickering light enhances the festive atmosphere, making guests feel cozy and welcome. Always supervise burning candles and extinguish before leaving."
+        ]
+      },
+      {
+        "heading": "Common Decor Pitfalls to Sidestep",
+        "paragraphs": [
+          "A common mistake is overcrowding the table with too many decorative items. While layering is good, excessive elements can make the table feel cluttered and leave insufficient space for serving dishes, drinks, and guest comfort. Aim for balance and intentional placement. Ensure there is enough negative space for each setting to breathe. Less can often be more impactful.",
+          "Centerpieces that are too tall can hinder conversation across the table, forcing guests to crane their necks or peer around decor. When seated, the line of sight should remain clear. Keep the main body of your centerpiece, including any floral arrangements, under 10-12 inches in height. Slender candlesticks are acceptable if they are thin and don't block the view between diners.",
+          "Neglecting proper candle safety is a serious oversight. Always place pillar candles in sturdy, non-flammable holders that fit securely. Position candles well away from any flammable materials such as fabric runners, dried flowers, or paper decorations. Never leave burning candles unattended, especially in a busy dining environment. Extinguish all candles before leaving the room.",
+          "Mixing too many disparate styles or material types can result in a disjointed tablescape. For example, pairing rustic burlap with highly polished silver and ultra-modern glass might clash. Strive for a cohesive aesthetic by selecting materials and styles that complement each other. If you choose a rustic theme, stick to natural wood and woven textures; for an elegant look, opt for glass, metal, and fine linens."
+        ]
+      }
+    ],
+    "asins": [
+      "B08S375D62",
+      "B08CPYLM1F"
+    ],
+    "products": [
+      {
+        "id": "b1b799b0-2b22-44ad-904a-8817c12a9c43",
+        "asin": "B08CPYLM1F",
+        "title": "Dobby Stripe Table Runner for Thanksgiving Tablescapes",
+        "image": "https://m.media-amazon.com/images/I/91CF5BeCxTL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "9a6348c0-b102-42cc-afb5-9c14fdd65764",
+        "asin": "B08S375D62",
+        "title": "Measure Your Table First for Orange Placemats for Thanksgiving Tablescapes",
+        "image": "https://m.media-amazon.com/images/I/91frfsdMrAL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      }
+    ]
+  },
+  {
+    "title": "Elevate Your Holiday Decor: Tree Topper Ideas for Every Style",
+    "seoTitle": "Tree Topper Ideas: Find Your Perfect Holiday Crown",
+    "metaDescription": "Discover unique tree topper ideas on a budget. Explore velvet bows, Moravian stars, angels, and more to crown your holiday tree with Amazon finds.",
+    "intro": "Before selecting a tree topper, measure your tree's height and the available ceiling clearance to ensure a perfect fit. Consider the strength of your tree's top branch, as some toppers are heavier than others. Choose a topper that complements your overall holiday decor theme, creating a cohesive and inviting atmosphere in your home.",
+    "searchIntent": "christmas tree toppers, holiday tree decorations, unique tree toppers",
+    "discoverAngle": "The crowning glory of your holiday tree",
+    "matchTerms": [
+      "tree topper ideas",
+      "velvet tree bow",
+      "moravian star topper",
+      "rattan star topper",
+      "glass finial topper",
+      "angel tree topper",
+      "snowflake tree topper",
+      "starburst tree topper"
+    ],
+    "productAngles": [
+      "Velvet Bow Toppers",
+      "Moravian Star Toppers",
+      "Angel Toppers",
+      "Snowflake Toppers",
+      "Glass Finial Toppers",
+      "Rattan Star Toppers"
+    ],
+    "buyingTips": [
+      "Measure your tree's height and ceiling clearance to ensure the topper fits without touching the ceiling.",
+      "Consider the material's durability and how it complements your existing decorations, such as glass for elegance or rattan for a natural look.",
+      "Check for specific care instructions to maintain your topper's appearance year after year, especially for delicate materials.",
+      "Ensure the topper has a stable base or attachment mechanism that securely fits over your tree's top branch."
+    ],
+    "faq": [
+      {
+        "question": "How do I choose the right size tree topper?",
+        "answer": "Consider your tree's height and the ceiling clearance; a topper should typically be about 1/10th the height of your tree for good proportion."
+      },
+      {
+        "question": "How do I attach a tree topper securely?",
+        "answer": "Many toppers have a coil or cone base that slides over the top branch; for heavier toppers, you might need to reinforce the top branch with a stake or zip ties."
+      },
+      {
+        "question": "Can I use a tree topper on an artificial tree?",
+        "answer": "Yes, most tree toppers are designed to fit both real and artificial trees, but ensure the top branch is sturdy enough to support its weight."
+      },
+      {
+        "question": "How do I clean a velvet bow topper that has collected dust during storage?",
+        "answer": "Use a lint roller or a piece of masking tape to gently lift dust from the surface of the velvet. For deeper cleaning, use a handheld vacuum on its lowest setting with a brush attachment. Avoid using water or liquid cleaners, as these can flatten the velvet pile or cause the internal stiffening wire to rust."
+      },
+      {
+        "question": "Is a glass finial safe for an artificial tree with very thin, flexible branches?",
+        "answer": "A glass finial can be used if you reinforce the top branch. Purchase a green metal garden stake or a specialized tree topper support rod from a craft store. Attach the stake to the center pole of the tree with zip ties, extending it upward to provide a solid, non-flexible post for the finial to sit on."
+      },
+      {
+        "question": "What is the best way to store a Moravian star to prevent the points from breaking?",
+        "answer": "Keep the original manufacturer's packaging, as it usually includes custom-molded plastic or foam inserts. If you no longer have the box, wrap the star in several layers of acid-free tissue paper and place it inside a rigid plastic container. Avoid storing it in a soft bag or a cardboard box that could be crushed by heavier decorations."
+      }
+    ],
+    "slug": "tree-topper-ideas",
+    "eyebrow": "Home decor buying guide",
+    "priority": "P1",
+    "sections": [
+      {
+        "heading": "How to Choose the Right Material for Your Tree's Strength",
+        "paragraphs": [
+          "Before selecting a topper, evaluate the structural integrity of your tree's top leader branch. For lightweight artificial trees or slim pencil styles, a velvet bow or a wire-frame snowflake is ideal because they exert minimal pressure on the needles. If you prefer a heavy glass finial or a large Moravian star, check the product listing for the item's weight; anything over one pound typically requires a reinforced support rod. For natural trees with flexible branches, look for toppers with a deep conical base that can be secured with floral wire to prevent the topper from leaning or falling.",
+          "Consider the lighting and finish of the material to ensure it aligns with your existing setup. If your tree features warm white LEDs, choose an angel or star with matching bulb temperatures to avoid a jarring visual contrast. For non-lit options like rattan stars or velvet bows, look for high-quality fabrics or natural fibers that catch the ambient room light. If you are a renter or want to avoid messy cords, prioritize battery-operated toppers with built-in timers. These allow you to place the tree anywhere in the room without worrying about proximity to a wall outlet or hiding long power cables."
+        ]
+      },
+      {
+        "heading": "Precise Measurements for a Balanced Silhouette",
+        "paragraphs": [
+          "Achieving a professional look requires following the 1:10 ratio rule for proportions. A standard 7.5-foot tree generally looks best with a topper measuring between 8 and 12 inches in height. If you choose a 15-inch glass finial for a small 6-foot tree, the display will look top-heavy and unstable. Measure the distance from the tip of the leader branch to the ceiling before you buy. You should aim for at least 6 inches of clearance to prevent the topper from touching the ceiling, which can cause scuffs on the paint or make the room feel cramped and cluttered.",
+          "Beyond height, check the diameter of the topper's attachment mechanism. Most toppers use a 2-inch wide coil or a 4-inch wide plastic cone. If your tree has a very thick top branch, a narrow coil might not fit, requiring you to trim the branch or use a different mounting method. For rattan stars that often come with simple wire bases, have green floral wire or zip ties ready to reinforce the connection. Always verify the 'Product Dimensions' section on the listing to ensure the width of the topper does not exceed the width of the top tier of branches."
+        ]
+      },
+      {
+        "heading": "Coordinating Toppers with Your Home's Interior Design",
+        "paragraphs": [
+          "In a formal living room with metallic accents and velvet furniture, a glass finial or a classic angel topper provides a sophisticated finish. Match the metal plating—whether it is gold, silver, or champagne—to your existing hardware like picture frames or light fixtures. If your room features high ceilings and crown molding, a multi-tiered glass finial adds vertical interest that draws the eye upward. Ensure the angel’s robes are made of stiffened fabrics like organza or silk so they maintain their shape even if the tree is placed near a drafty entryway or a heating vent.",
+          "For a cozy family room or a rustic den with wood beams, a rattan star or a large velvet bow creates a grounded, approachable feel. These materials are shatterproof and durable, making them excellent choices for high-traffic areas where children or pets might accidentally bump the tree. A deep red or forest green velvet bow adds a rich pop of color without the fragility of glass. If your home leans toward a coastal or farmhouse aesthetic, the natural texture of a woven rattan star complements linen stockings and wooden ornaments while providing a matte finish that softens the glow of the lights.",
+          "In a contemporary or minimalist space with clean lines and neutral tones, a geometric Moravian star or a laser-cut snowflake topper acts as a striking focal point. These designs often feature sharp angles and symmetrical patterns that mirror modern architectural elements. Choose a snowflake with a silver glitter finish to reflect light in a room with large windows. For a truly minimalist look, an unlit Moravian star in white or brushed metal provides a clean silhouette against a sparsely decorated tree, emphasizing the form of the tree itself rather than overwhelming it with excessive color or light."
+        ]
+      },
+      {
+        "heading": "Installation Pitfalls and Stability Solutions",
+        "paragraphs": [
+          "One of the most common mistakes is simply sliding the topper onto the highest branch and hoping it stays upright. To avoid the 'leaning topper' look, use a double-branch technique. Take the main leader branch and one adjacent side branch, then zip-tie them together to create a rigid vertical support. This is especially vital for heavy glass finials or large angels with wide bases. If the topper features a spiral wire base, wind it tightly around the reinforced branches. Always perform a 'wobble test' by gently shaking the tree to ensure the topper remains centered and secure.",
+          "Power cord management is another critical factor for corded toppers. The weight of the plug can often pull the topper to one side, ruining the symmetry of your tree. Secure the cord to the trunk of the tree using green floral wire every 12 inches as you move downward toward the outlet. This hides the wire and distributes the weight evenly. If you are using a battery-operated topper, ensure the battery pack is tucked into a sturdy interior branch where it won't be visible. Always check that the topper is UL-certified for safety and does not exceed the wattage of your tree's power hub."
+        ]
+      }
+    ],
+    "asins": [
+      "B004B9RKI6",
+      "B003DA5I0Q",
+      "B0FP16QMYR"
+    ],
+    "products": [
+      {
+        "id": "6d64b5d5-f84d-4db1-b448-c52b4e87c456",
+        "asin": "B0FP16QMYR",
+        "title": "Easy Tree Topper Ideas for Burgundy Velvet Bows",
+        "image": "https://m.media-amazon.com/images/I/81AD4L5htmL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "4db956f1-a552-4402-9c03-a6eff6659131",
+        "asin": "B003DA5I0Q",
+        "title": "tree topper ideas for a classic living room tree display",
+        "image": "https://m.media-amazon.com/images/I/71Ngak24FAL._AC_SL1000_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "b9167072-71c7-4521-950d-9eeb2ede60eb",
+        "asin": "B004B9RKI6",
+        "title": "Fit Check for Your Christmas Tree for Cozy Star Tree Topper Ideas",
+        "image": "https://m.media-amazon.com/images/I/61Rj40ln3fL._AC_SL1000_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      }
+    ]
+  },
+  {
+    "title": "Decorating Your Thanksgiving Table on a Budget",
+    "seoTitle": "Budget Thanksgiving Table Decor: Amazon Finds",
+    "metaDescription": "Set a beautiful Thanksgiving table without breaking the bank. Discover affordable Amazon finds for placemats, runners, candle holders, and serving platters.",
+    "intro": "Measure your table's length and width to ensure placemats and runners fit properly and complement your dining space. Consider your existing dinnerware colors to choose complementary autumn hues for your new decor items. Layering a table runner over a tablecloth, then adding placemats and a centerpiece, creates a cohesive and inviting look for your holiday meal.",
+    "searchIntent": "Thanksgiving table decor, fall dining, holiday centerpiece",
+    "discoverAngle": "Warm and inviting autumn feast",
+    "matchTerms": [
+      "thanksgiving table",
+      "thanksgiving placemats",
+      "fall table runner",
+      "pumpkin candle holders",
+      "autumn serving platter"
+    ],
+    "productAngles": [
+      "Thanksgiving placemats",
+      "Fall table runner",
+      "Pumpkin candle holders",
+      "Autumn serving platter",
+      "Harvest centerpieces",
+      "Seasonal napkin rings"
+    ],
+    "buyingTips": [
+      "Always measure your table's length and width before purchasing runners or placemats to ensure proper fit and overhang.",
+      "Opt for durable materials like cotton or polyester for placemats and runners that can withstand spills and frequent use.",
+      "Check care instructions for all fabric items; many fall-themed linens are machine washable for easy cleanup after your meal.",
+      "Ensure candle holders have a stable base and are appropriately sized for the candles you plan to use, preventing tipping."
+    ],
+    "faq": [
+      {
+        "question": "How do I choose the right size table runner?",
+        "answer": "A table runner should typically hang 6 to 12 inches over each end of your table, so measure your table's length and add 12 to 24 inches for the total runner length."
+      },
+      {
+        "question": "What materials are best for Thanksgiving placemats?",
+        "answer": "Look for placemats made from cotton, linen, or durable synthetics that are easy to clean and complement your existing dinnerware."
+      },
+      {
+        "question": "Can I mix different fall themes on my table?",
+        "answer": "Yes, mixing elements like pumpkins, leaves, and harvest motifs can create a rich, layered look, as long as the colors complement each other for a cohesive design."
+      },
+      {
+        "question": "Can I use non-Thanksgiving specific decor for a fall table?",
+        "answer": "Yes, absolutely. Look for general fall-themed items like plain orange, brown, or gold placemats, solid colored runners, or simple glass candle holders. You can then add a few specific Thanksgiving elements, such as small turkey figurines, mini cornucopia-shaped items, or a \"Give Thanks\" banner, to tie it into the holiday without needing entirely new decor."
+      },
+      {
+        "question": "How can I make my table feel festive without buying a full centerpiece?",
+        "answer": "Get creative with items you might already have or can find affordably. Gather small gourds, pinecones, or colorful leaves from your yard or a local park. Arrange them artfully in a wooden bowl, a glass vase, or simply scatter them along your runner. Add a few pillar candles in varying heights or a string of battery-operated fairy lights for a warm, inviting glow that creates a festive atmosphere without a traditional centerpiece."
+      },
+      {
+        "question": "What's the best way to store seasonal decor after Thanksgiving?",
+        "answer": "Clean all fabric items, like placemats and runners, according to their care instructions before storing to prevent any lingering stains from setting. Wrap delicate items such as ceramic pumpkin candle holders or glass platters in tissue paper or bubble wrap to protect them from chips and cracks. Store everything in clearly labeled, sturdy bins in a cool, dry place, like a closet or attic, to keep them safe and organized until next year's celebration."
+      }
+    ],
+    "slug": "thanksgiving-table",
+    "eyebrow": "Home decor buying guide",
+    "priority": "P1",
+    "sections": [
+      {
+        "heading": "How to choose the right pieces for your Thanksgiving table",
+        "paragraphs": [
+          "When selecting placemats and runners, consider materials beyond basic cotton or polyester. Explore options like textured jute for a rustic feel, or linen blends for a more elegant touch. Standard rectangular placemats are often 12x18 inches, while round ones typically measure 15 inches in diameter. Runners commonly range from 13 to 15 inches in width and come in various lengths. Ensure the material complements your existing dinnerware and can be easily cleaned after potential spills. Always check the product description for exact dimensions and material composition.",
+          "For pumpkin candle holders, look for materials like ceramic, painted glass, or metal that offer stability. Decide if you prefer real candles or safer, flameless LED alternatives, and ensure the holder's opening accommodates your chosen candle size (e.g., standard taper, pillar up to 3 inches). When choosing a harvest centerpiece, consider its scale relative to your table size. A taller arrangement might suit a larger table, while a low-profile option is better for intimate gatherings. Check if candles or other decorative fillers are included with the centerpiece.",
+          "An autumn serving platter can be a functional focal point. Common sizes for main dishes range from 14 to 18 inches in length or diameter. Look for durable ceramic, stoneware, or even melamine options, checking if they are microwave, oven, or dishwasher safe for convenience. Seasonal napkin rings, whether made of metal, wood, or fabric, add a polished finish. Ensure they are large enough to comfortably hold a folded napkin, typically with an inner diameter of at least 1.5 inches. Coordinate their style with your placemats and runner for a cohesive look."
+        ]
+      },
+      {
+        "heading": "Measure and plan before you buy",
+        "paragraphs": [
+          "Before purchasing, measure your table's length and width precisely. For runners, aim for an overhang of 6 to 12 inches on each end; a 72-inch runner is ideal for a 60-inch table. Calculate the number of placemats needed, remembering to account for potential extra guests. Consider your table's shape: rectangular placemats work well on most tables, while round tables might benefit from round placemats or a square tablecloth laid diagonally. Don't forget to measure any buffet or serving tables if you plan to extend your decor there.",
+          "Adapt your decor choices based on your table's dimensions. For smaller tables, like those seating four to six guests (typically 4-6 feet long), opt for a single, understated runner and a compact centerpiece to prevent overcrowding. Larger tables, accommodating eight or more guests (8+ feet long), can handle multiple smaller centerpieces spaced along the runner or a grander central arrangement. Always ensure there is ample clear space remaining for dinnerware, glassware, and serving dishes, allowing guests to dine comfortably without feeling cramped."
+        ]
+      },
+      {
+        "heading": "Styling ideas for a cohesive look",
+        "paragraphs": [
+          "Build your Thanksgiving table around a warm autumn color palette, incorporating hues like rust orange, deep gold, burgundy, olive green, and cream. Layering textures adds depth and interest; pair a woven jute runner with smooth ceramic placemats, or use velvet ribbons on napkin rings. Integrate natural elements such as small decorative gourds, acorns, or faux fall leaves alongside your purchased items. This blend creates a rich, inviting atmosphere that feels both festive and thoughtfully curated.",
+          "Combine your harvest centerpiece with pumpkin candle holders to create a dynamic focal point. Vary the heights of your decorative elements for visual appeal; place taller items in the center and flank them with lower candle holders or smaller gourds. Group items in odd numbers, like three or five, as this often feels more balanced and aesthetically pleasing. Crucially, ensure your centerpiece is not so tall or wide that it obstructs guests' views across the table, allowing for easy conversation.",
+          "Position your autumn serving platter strategically, perhaps holding the main dish or a vibrant appetizer, making it a functional part of your decor. Choose seasonal napkin rings that complement your chosen placemats and runner. For example, metallic rings can add a touch of elegance, while wooden rings offer a rustic charm. Fabric rings can introduce softness and additional texture. The goal is to ensure each element contributes to the overall theme, creating a harmonious and inviting dining experience."
+        ]
+      },
+      {
+        "heading": "Mistakes to avoid when decorating your Thanksgiving table",
+        "paragraphs": [
+          "A common mistake is filling the table with too many decorative items, leaving insufficient space for actual dining. Ensure there's ample room for each guest's place setting, including dinner plates, side plates, glassware, and cutlery. Also, allow generous space for serving dishes, condiments, and drinks. A table that is beautiful but impractical can detract from the dining experience. Prioritize functionality and comfort, making sure guests can easily reach items without feeling cramped.",
+          "When incorporating candles, never leave lit flames unattended, especially with children or pets present. Position candle holders securely on a stable surface, away from flammable materials like napkins, dried floral arrangements, or curtains. If using real candles, ensure holders have wide bases and adequately catch any wax drips. For complete peace of mind, consider flameless LED candles; they provide a warm glow without any fire risk, making them an excellent alternative for a busy holiday table.",
+          "Always consider the ease of cleanup when selecting Thanksgiving decor. Opt for placemats and runners made from durable, stain-resistant materials that are machine washable for quick post-meal tidying. Avoid overly delicate items that require extensive handwashing if you prefer a hassle-free cleanup. Ensure any autumn serving platters are genuinely food-safe and practical for serving, not just decorative. Choosing items that are both beautiful and easy to maintain will significantly reduce stress after your holiday feast."
+        ]
+      }
+    ],
+    "asins": [
+      "B0D59PMQZQ"
+    ],
+    "products": [
+      {
+        "id": "a080f402-6978-46fe-b99b-44df4cfc9e60",
+        "asin": "B0D59PMQZQ",
+        "title": "How to Choose Round Placemats for your Thanksgiving Table Decor",
+        "image": "https://m.media-amazon.com/images/I/81kjKlcIlSL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "b1b799b0-2b22-44ad-904a-8817c12a9c43",
+        "asin": "B08CPYLM1F",
+        "title": "Dobby Stripe Table Runner for Thanksgiving Tablescapes",
+        "image": "https://m.media-amazon.com/images/I/91CF5BeCxTL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "9a6348c0-b102-42cc-afb5-9c14fdd65764",
+        "asin": "B08S375D62",
+        "title": "Measure Your Table First for Orange Placemats for Thanksgiving Tablescapes",
+        "image": "https://m.media-amazon.com/images/I/91frfsdMrAL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
