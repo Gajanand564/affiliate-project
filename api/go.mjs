@@ -12,6 +12,10 @@ export function goTarget(query = {}) {
     const value = String(query[key] || '');
     if (/^[a-zA-Z0-9_.:-]{1,120}$/.test(value)) url.searchParams.set(key, value);
   }
+  for (const key of ['vid', 'sid']) {
+    const value = query[key];
+    if (typeof value === 'string' && /^[a-z0-9]{8,40}$/.test(value)) url.searchParams.set(key, value);
+  }
   url.searchParams.set('route', 'country');
   return url.toString();
 }

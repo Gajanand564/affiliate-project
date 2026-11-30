@@ -2,16 +2,8 @@ import { motion } from "framer-motion";
 import { ArrowRight, Star } from "lucide-react";
 import { IMG_BASE } from "../services/api";
 import { sizedImage } from "../services/images.mjs";
-import { attributedHref, getAttribution } from "../services/attribution.mjs";
-
-// One tap to Amazon from guide pages (audit 2026-11-10): /go/ASIN picks
-// Amazon.in for India and the tagged Amazon.com product for everyone else,
-// and keeps the visit's source (e.g. pinterest) for click reports.
-export function amazonGoHref(asin, medium = "trend_page") {
-  const campaign = getAttribution();
-  const params = new URLSearchParams({ src: "site", ...campaign, utm_medium: medium });
-  return `/go/${asin}?${params.toString()}`;
-}
+import { attributedHref } from "../services/attribution.mjs";
+import { amazonGoHref } from "../services/amazonLinks.mjs";
 
 const categoryLabels = {
   decor: "Home Decor",
@@ -33,7 +25,7 @@ function StarRating({ rating }) {
   );
 }
 
-export default function DealCard({ deal, index = 0, compact = false, isMobile = false, amazonButton = false }) {
+export default function DealCard({ deal, index = 0, compact = false, isMobile = false, amazonButton = false, amazonMedium }) {
   const imgSrc = deal.image ? (/^https?:\/\//.test(deal.image) ? sizedImage(deal.image, 500) : IMG_BASE + deal.image) : null;
   const isCompact = compact || isMobile;
   const detailsHref = deal.asin ? attributedHref(`/deal/${deal.asin}`) : deal.affiliateUrl;
@@ -123,7 +115,7 @@ export default function DealCard({ deal, index = 0, compact = false, isMobile = 
         {amazonButton && deal.asin && (
           <>
             <a
-              href={amazonGoHref(deal.asin)}
+              href={amazonGoHref(deal.asin, amazonMedium)}
               target="_blank"
               rel="noopener noreferrer nofollow sponsored"
               style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 7, width: "100%",

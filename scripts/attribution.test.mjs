@@ -1,6 +1,8 @@
 import { test, beforeEach } from 'node:test';
 import assert from 'node:assert/strict';
 import { getAttribution, attributedHref } from '../src/services/attribution.mjs';
+import { amazonGoHref } from '../src/services/amazonLinks.mjs';
+import { goTarget } from '../api/go.mjs';
 
 beforeEach(() => {
   const storage = new Map();
@@ -35,4 +37,19 @@ test('does not tag external URLs, copy click IDs, or overwrite explicit product 
 test('storage denied still retains current landing attribution', () => {
   window.sessionStorage.getItem = () => { throw new Error('Denied'); };
   assert.equal(getAttribution().utm_source, 'instagram');
+});
+
+test('a shopping link preserves Instagram attribution and the visit IDs through the redirect', () => {
+  const storage = new Map();
+  window.localStorage = { getItem: (key) => storage.get(key), setItem: (key, value) => storage.set(key, value) };
+  const asin = 'B089BXG3GR';
+  const href = new URL(amazonGoHref(asin, 'social_finds'), window.location.origin);
+  const target = new URL(goTarget({ ...Object.fromEntries(href.searchParams), asin }));
+  assert.equal(target.pathname, '/api/go/' + asin);
+  assert.equal(target.searchParams.get('utm_source'), 'instagram');
+  assert.equal(target.searchParams.get('utm_medium'), 'organic_social');
+  assert.equal(target.searchParams.get('utm_content'), asin);
+  assert.match(target.searchParams.get('vid'), /^v[a-z0-9]{16}$/);
+  assert.match(target.searchParams.get('sid'), /^s[a-z0-9]{16}$/);
+  assert.equal(target.searchParams.get('route'), 'country');
 });
