@@ -187,6 +187,15 @@
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
+      },
+      {
+        "id": "df058c8a-30fb-4979-a0ba-6fe452f7158a",
+        "asin": "B07JQHC5W3",
+        "title": "Wallpaper Ideas for a Bedroom Accent Wall Using a Smoothing Tool Kit",
+        "image": "https://m.media-amazon.com/images/I/61i9mX9BIxL._AC_SL1500_.jpg",
+        "category": "wall-decor",
+        "rating": 4.5,
+        "reviews": 0
       }
     ]
   },
@@ -1233,6 +1242,15 @@
         "reviews": 0
       },
       {
+        "id": "df058c8a-30fb-4979-a0ba-6fe452f7158a",
+        "asin": "B07JQHC5W3",
+        "title": "Wallpaper Ideas for a Bedroom Accent Wall Using a Smoothing Tool Kit",
+        "image": "https://m.media-amazon.com/images/I/61i9mX9BIxL._AC_SL1500_.jpg",
+        "category": "wall-decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "59c3b9cd-9c6f-42e2-b023-e5e42eac0e2e",
         "asin": "B0DDXS6L6Z",
         "title": "Wainscoting And Beadboard Styles: Vamos Tile 100-Piece Glossy Wooden Marble Grain ...",
@@ -1300,15 +1318,6 @@
         "asin": "B0GWHG5RJ6",
         "title": "Cozy Christmas Wallpaper Ideas with a Soft Sherpa Fleece Throw",
         "image": "https://m.media-amazon.com/images/I/81QdM9P3+ZL._AC_SL1500_.jpg",
-        "category": "wall-decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "4c07a7c5-7e75-415d-b32d-dd79ec404ffc",
-        "asin": "B08HKXSFNN",
-        "title": "Christmas Wallpaper Ideas and Festive Snowflake Window Clings",
-        "image": "https://m.media-amazon.com/images/I/81rCApbWIBS._AC_SL1500_.jpg",
         "category": "wall-decor",
         "rating": 4.5,
         "reviews": 0
@@ -6998,9 +7007,19 @@
       }
     ],
     "asins": [
-      "B0G38CYWJ5"
+      "B0G38CYWJ5",
+      "B07JQHC5W3"
     ],
     "products": [
+      {
+        "id": "df058c8a-30fb-4979-a0ba-6fe452f7158a",
+        "asin": "B07JQHC5W3",
+        "title": "Wallpaper Ideas for a Bedroom Accent Wall Using a Smoothing Tool Kit",
+        "image": "https://m.media-amazon.com/images/I/61i9mX9BIxL._AC_SL1500_.jpg",
+        "category": "wall-decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
       {
         "id": "cdbc9cdd-1ca2-4d66-a111-7fe59120054c",
         "asin": "B0G38CYWJ5",
