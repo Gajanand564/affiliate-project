@@ -7192,7 +7192,8 @@
     ],
     "asins": [
       "B07QB4HD5R",
-      "B07QXYN1H6"
+      "B07QXYN1H6",
+      "B084WY67XL"
     ],
     "products": [
       {
@@ -7209,6 +7210,15 @@
         "asin": "B07QB4HD5R",
         "title": "tree decorating ideas with a gold glitter star tree topper",
         "image": "https://m.media-amazon.com/images/I/71F8Bsdq38L._AC_SL1281_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "b4be3dc1-2d49-4ada-81ba-5cc9f0ceebc8",
+        "asin": "B084WY67XL",
+        "title": "Acrylic Crystal Garland Strands for Tree Decorating Ideas",
+        "image": "https://m.media-amazon.com/images/I/71v5BljseqL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
