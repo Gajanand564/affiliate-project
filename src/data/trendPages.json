@@ -6155,7 +6155,8 @@
       "B0B5D6R6GV",
       "B00KN979MU",
       "B07FP117WW",
-      "B073SMP1QP"
+      "B073SMP1QP",
+      "B08DH5XM8P"
     ],
     "products": [
       {
@@ -6226,6 +6227,15 @@
         "asin": "B07FP117WW",
         "title": "Tree Topper Ideas Using a Moravian Star for Living Room Holiday Decor",
         "image": "https://m.media-amazon.com/images/I/819YM0cdQ2L._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "961a86bb-2cbf-4765-87c8-e1133aee289a",
+        "asin": "B08DH5XM8P",
+        "title": "tree topper ideas for a rustic living room tree",
+        "image": "https://m.media-amazon.com/images/I/71LI1LQyceL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
