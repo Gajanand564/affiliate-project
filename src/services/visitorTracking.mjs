@@ -59,7 +59,10 @@ export function trackVisit(type, { path = window.location.pathname, asin = '' } 
 
 // Query params that join an Amazon click to the current visit journey.
 export function journeyParams() {
-  if (!trackingAllowed(typeof window !== 'undefined' ? window.location.pathname : '')) return {};
+  if (typeof window === 'undefined') return {};
+  // js=1 marks a link built in a real browser (also with Do Not Track); links read
+  // from the prerendered HTML by crawlers lack it and reach Amazon untagged (2026-12-04).
+  if (!trackingAllowed(window.location.pathname)) return { js: '1' };
   const ids = visitorIds();
-  return ids ? { vid: ids.visitorId, sid: ids.sessionId } : {};
+  return ids ? { vid: ids.visitorId, sid: ids.sessionId, js: '1' } : { js: '1' };
 }

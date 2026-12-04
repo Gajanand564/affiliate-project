@@ -51,5 +51,6 @@ test('a shopping link preserves Instagram attribution and the visit IDs through 
   assert.equal(target.searchParams.get('utm_content'), asin);
   assert.match(target.searchParams.get('vid'), /^v[a-z0-9]{16}$/);
   assert.match(target.searchParams.get('sid'), /^s[a-z0-9]{16}$/);
+  assert.equal(target.searchParams.get('js'), '1');
   assert.equal(target.searchParams.get('route'), 'country');
 });

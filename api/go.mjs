@@ -16,6 +16,7 @@ export function goTarget(query = {}) {
     const value = query[key];
     if (typeof value === 'string' && /^[a-z0-9]{8,40}$/.test(value)) url.searchParams.set(key, value);
   }
+  if (query.js === '1') url.searchParams.set('js', '1');
   url.searchParams.set('route', 'country');
   return url.toString();
 }
