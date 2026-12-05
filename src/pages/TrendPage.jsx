@@ -33,6 +33,8 @@ function setCanonical(href) {
   el.setAttribute("href", href);
 }
 
+const GUIDE_PRODUCT_LIMIT = 7;
+
 function textForDeal(deal) {
   return `${deal.title || ""} ${deal.desc || ""} ${deal.category || ""}`.toLowerCase();
 }
@@ -84,11 +86,11 @@ export default function TrendPage({ staticRender = false }) {
       .filter((deal) => trendMatches(page, deal))
       .sort((a, b) => scoreDeal(page, b) - scoreDeal(page, a));
 
-    return exact.slice(0, 12);
+    return exact.slice(0, GUIDE_PRODUCT_LIMIT);
   }, [deals, page]);
   // Products saved with the guide render at once (and in the pre-rendered
   // HTML); live catalog data replaces them when it loads. No prices shown.
-  const shownDeals = selectedDeals.length || !loading ? selectedDeals : (page?.products || []);
+  const shownDeals = selectedDeals.length || !loading ? selectedDeals : (page?.products || []).slice(0, GUIDE_PRODUCT_LIMIT);
 
   if (!page) return <Navigate to="/trends/wainscoting-and-beadboard-styles" replace />;
 
