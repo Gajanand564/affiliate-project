@@ -5975,7 +5975,8 @@
     "asins": [
       "B0CDLXVVVZ",
       "B0D4551VHM",
-      "B07S3TC8F4"
+      "B07S3TC8F4",
+      "B07PHFVRM2"
     ],
     "products": [
       {
@@ -5992,6 +5993,15 @@
         "asin": "B0CDLXVVVZ",
         "title": "Arranging a Garland on Mantle with Round Wooden Trays",
         "image": "https://m.media-amazon.com/images/I/617mf1V6DlL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "dfd9d487-ab11-472b-aefa-491c4d03fb4a",
+        "asin": "B07PHFVRM2",
+        "title": "Faux Eucalyptus Garland for Timeless Greenery for Garland on Mantle",
+        "image": "https://m.media-amazon.com/images/I/71OqSKj0Y6L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -6103,7 +6113,8 @@
       "B0CCVD4D76",
       "B0CN4LMWX3",
       "B07Z8RWG9N",
-      "B0731FCS58"
+      "B0731FCS58",
+      "B07BBLYP6V"
     ],
     "products": [
       {
@@ -6147,6 +6158,15 @@
         "asin": "B0CN4LMWX3",
         "title": "Polka Dot Wallpaper Look with Lahome Abstract Area Rug for Living Room",
         "image": "https://m.media-amazon.com/images/I/91pezMckn8L._AC_SL1500_.jpg",
+        "category": "wall-decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "d8ef8c51-b1e3-4c86-bb94-98f1593fb464",
+        "asin": "B07BBLYP6V",
+        "title": "Polka Dot Wallpaper Style with Cotton Sheet Set for Bedroom Decor",
+        "image": "https://m.media-amazon.com/images/I/71kQ-YVkPHL._AC_SL1500_.jpg",
         "category": "wall-decor",
         "rating": 4.5,
         "reviews": 0
@@ -6693,6 +6713,20 @@
           "A frequent mistake during installation is applying wall decals and adhesive mounts onto freshly painted surfaces without allowing adequate curing time, which can lead to peeling paint or failed adhesion. Always wait at least thirty days after painting before applying any temporary wall decor. Furthermore, avoid placing your paper tree display in direct, harsh sunlight streaming through unshaded windows, as ultraviolet rays will quickly fade vibrant paper foliage and colored felt ornaments over the course of a few weeks.",
           "Proper post-holiday storage is essential for ensuring your paper and felt components last for many seasons. Gently peel away removable adhesive mounts and vinyl decals by pulling them back slowly and parallel to the wall surface rather than ripping them outward. Flatten all paper garlands and custom foliage shapes carefully, placing them between sheets of acid-free tissue paper inside a rigid cardboard portfolio box. Store this box flat in a temperature-controlled closet away from excessive humidity to prevent warping and creases."
         ]
+      }
+    ],
+    "asins": [
+      "B0FL29F82B"
+    ],
+    "products": [
+      {
+        "id": "97bdf9e5-7e5b-4a7a-90f7-2d3e790e71fe",
+        "asin": "B0FL29F82B",
+        "title": "Paper Christmas Tree Wall Decals for a Festive Living Room Window",
+        "image": "https://m.media-amazon.com/images/I/91c3qO9HTFL._AC_SL1500_.jpg",
+        "category": "wall-decor",
+        "rating": 4.5,
+        "reviews": 0
       }
     ]
   }
