@@ -5977,7 +5977,8 @@
       "B0D4551VHM",
       "B07S3TC8F4",
       "B07PHFVRM2",
-      "B07S3TCC4P"
+      "B07S3TCC4P",
+      "B0782GRYM7"
     ],
     "products": [
       {
@@ -6012,6 +6013,15 @@
         "asin": "B0CDLXVVVZ",
         "title": "Arranging a Garland on Mantle with Round Wooden Trays",
         "image": "https://m.media-amazon.com/images/I/617mf1V6DlL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "9712cc8c-09e3-4295-9e9e-3460dcbce96d",
+        "asin": "B0782GRYM7",
+        "title": "Black Fireplace Candelabra and Garland on Mantle Holiday Ideas",
+        "image": "https://m.media-amazon.com/images/I/61JibpXvRpL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
