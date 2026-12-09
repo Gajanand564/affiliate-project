@@ -6136,7 +6136,8 @@
       "B0731FCS58",
       "B07BBLYP6V",
       "B0D1YCNL1G",
-      "B0CGW9KT6X"
+      "B0CGW9KT6X",
+      "B0D4Z8Z7XR"
     ],
     "products": [
       {
@@ -6840,7 +6841,9 @@
     ],
     "asins": [
       "B0FP1CFZTK",
-      "B01N9XDMAD"
+      "B01N9XDMAD",
+      "B0D5YC87Z8",
+      "B08F7S7JKD"
     ],
     "products": [
       {
@@ -6857,6 +6860,24 @@
         "asin": "B01N9XDMAD",
         "title": "Glass Blown Ornament Lucky Mushroom for a Whimsical Christmas Garland",
         "image": "https://m.media-amazon.com/images/I/61EPwq7xgJL._AC_SL1200_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "935c679d-380e-4ba4-97f7-f114765637ca",
+        "asin": "B08F7S7JKD",
+        "title": "Whimsical Christmas Garland Ideas for a Boho Girls Bedroom",
+        "image": "https://m.media-amazon.com/images/I/610ECW3ILtL._AC_SL1001_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "81fe123b-05a7-4cf3-887b-fd81c9659fa3",
+        "asin": "B0D5YC87Z8",
+        "title": "Mini Christmas Trees for a Whimsical Christmas Garland Display",
+        "image": "https://m.media-amazon.com/images/I/91g687xi-UL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
