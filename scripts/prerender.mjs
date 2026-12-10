@@ -22,7 +22,7 @@ const server = await createServer({
   root, server: { middlewareMode: true }, appType: "custom",
 });
 try {
-  const { renderTrend } = await server.ssrLoadModule("/src/entry-prerender.jsx");
+  const { renderTrend, renderViralFinds } = await server.ssrLoadModule("/src/entry-prerender.jsx");
   const seen = new Set();
   await mkdir(path.join(dist, "trends"), { recursive: true });
   for (const page of pages) {
@@ -74,10 +74,9 @@ try {
       <h2>Home decor buying guides</h2><ul>${guideList}</ul>${disclosure}`,
   }));
   await writeFile(path.join(dist, "finds.html"), staticPage({
-    pathname: "/finds", title: "Shop our Instagram & Facebook finds | DealZone",
-    description: "Find the home decor products from DealZone's Instagram and Facebook posts, with a styling idea for each one and a one-tap link to Amazon.com.",
-    body: `<p>SEEN ON @HOMEDEALZONE</p><h1>Find the piece you saved.</h1>
-      <p>Shop the home decor finds from our Instagram and Facebook posts, with a styling idea for each one.</p>${disclosure}
+    pathname: "/finds", title: "Shop the products from our videos | DealZone",
+    description: "Shop the milk frother, car cleaning gel, veggie chopper and lip mask from Viral Daily Finds.",
+    body: `<h1>Shop the products from our videos.</h1>${disclosure}${renderViralFinds()}
       <h2>More home decor ideas</h2><ul>${guideList}</ul>`,
   }));
   await writeFile(path.join(dist, "trends.html"), staticPage({
