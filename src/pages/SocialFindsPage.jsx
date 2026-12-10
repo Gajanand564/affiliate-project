@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import Header from '../components/Header';
 import Footer from '../components/Footer';
 import DealCard from '../components/DealCard';
+import ViralDailyFinds from './ViralDailyFinds';
 import { getDeals, getSocialPosts } from '../services/api';
 import { getAttribution, attributedHref } from '../services/attribution.mjs';
 import published from '../data/socialFinds.json';
@@ -22,7 +23,7 @@ export default function SocialFindsPage() {
   const [query, setQuery] = useState('');
   useEffect(() => {
     getAttribution();
-    document.title = 'Shop our Instagram & Facebook finds | DealZone';
+    document.title = 'Shop the products from our videos | DealZone';
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.href = 'https://www.freedealzone.biz/finds';
     let alive = true;
@@ -39,13 +40,13 @@ export default function SocialFindsPage() {
     <Header />
     <main className="social-finds">
       <section className="finds-intro">
-        <p className="finds-eyebrow">SEEN ON @HOMEDEALZONE</p>
-        <h1>Find the piece you saved.</h1>
-        <p>Shop the home decor finds from our Instagram and Facebook posts, with a styling idea for each one.</p>
+        <h1>Shop the products from our videos.</h1>
         <p>More room ideas every day: <a href="https://www.pinterest.com/homedealzone/" target="_blank" rel="noopener noreferrer">follow us on Pinterest ↗</a></p>
         <p className="finds-notice">Amazon.com picks for US shoppers. Prices, availability and delivery depend on your address. As an Amazon Associate I earn from qualifying purchases.</p>
       </section>
+      <ViralDailyFinds />
       <section className="finds-posts" aria-label="Products from our posts">
+        <h2>HomeDealZone finds</h2>
         {status === 'loading' && <p role="status">Loading our latest finds…</p>}
         {status === 'error' && <p role="alert">We could not load the products. Please refresh or <a href="/#deals">browse all finds</a>.</p>}
         {status === 'ready' && <label className="finds-search">
