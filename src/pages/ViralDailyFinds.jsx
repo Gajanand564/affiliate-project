@@ -1,5 +1,17 @@
 const products = [
   {
+    asin: 'B00BAGTNAQ',
+    name: 'ChomChom Pet Hair Remover',
+    detail: 'Original reusable roller for couches and bedding',
+    image: 'https://m.media-amazon.com/images/I/41D%2Bq6JzToL._AC_.jpg',
+  },
+  {
+    asin: 'B01M9I779L',
+    name: 'Dash Mini Waffle Maker',
+    detail: 'Aqua mini waffle iron with a 4-inch cooking surface',
+    image: 'https://m.media-amazon.com/images/I/41N15sGgPcL._AC_.jpg',
+  },
+  {
     asin: 'B09D8T11YS',
     name: 'Handheld Milk Frother',
     detail: 'Zulay Alpha Black with stand',
@@ -36,6 +48,7 @@ export default function ViralDailyFinds() {
             <div>
               <h3>{name}</h3>
               <p>{detail}</p>
+              <span className="viral-find-price">Current price on Amazon</span>
               <a
                 href={`https://www.amazon.com/dp/${asin}?th=1&tag=budgethome0f3-20`}
                 aria-label={`Buy ${name} on Amazon (affiliate link)`}
