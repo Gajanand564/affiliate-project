@@ -6843,7 +6843,8 @@
       "B0FP1CFZTK",
       "B01N9XDMAD",
       "B0D5YC87Z8",
-      "B08F7S7JKD"
+      "B08F7S7JKD",
+      "B07F17PKQD"
     ],
     "products": [
       {
@@ -6878,6 +6879,15 @@
         "asin": "B0D5YC87Z8",
         "title": "Mini Christmas Trees for a Whimsical Christmas Garland Display",
         "image": "https://m.media-amazon.com/images/I/91g687xi-UL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "bf45ce7c-c9ae-4e75-b48e-83e96f4e1d4c",
+        "asin": "B07F17PKQD",
+        "title": "Whimsical Christmas Garland for Tree and Party Decor",
+        "image": "https://m.media-amazon.com/images/I/7159IJzU+eL._AC_SL1001_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
