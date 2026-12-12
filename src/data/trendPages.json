@@ -3541,6 +3541,15 @@
         "reviews": 0
       },
       {
+        "id": "f3460112-6d38-44ba-b473-d12492a1742b",
+        "asin": "B099PHBHS1",
+        "title": "Whimsical Christmas Garland Ideas with Glass Christmas Tree Ornaments",
+        "image": "https://m.media-amazon.com/images/I/91cxGTCBaEL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
         "id": "4eeba26b-7a01-4731-8835-157dec9906f2",
         "asin": "B0BJ217KH7",
         "title": "Cozy Up Your Home with a Beautiful 9ft Handmade Christmas Garland",
@@ -3563,15 +3572,6 @@
         "asin": "B00EJ2DAX4",
         "title": "door decorations christmas wreath for an entryway",
         "image": "https://m.media-amazon.com/images/I/A1mVVX8J1LL._AC_SL1500_.jpg",
-        "category": "decor",
-        "rating": 4.5,
-        "reviews": 0
-      },
-      {
-        "id": "935c679d-380e-4ba4-97f7-f114765637ca",
-        "asin": "B08F7S7JKD",
-        "title": "Whimsical Christmas Garland Ideas for a Boho Girls Bedroom",
-        "image": "https://m.media-amazon.com/images/I/610ECW3ILtL._AC_SL1001_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
@@ -6492,6 +6492,15 @@
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
+      },
+      {
+        "id": "f3460112-6d38-44ba-b473-d12492a1742b",
+        "asin": "B099PHBHS1",
+        "title": "Whimsical Christmas Garland Ideas with Glass Christmas Tree Ornaments",
+        "image": "https://m.media-amazon.com/images/I/91cxGTCBaEL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
       }
     ]
   },
@@ -6844,7 +6853,8 @@
       "B01N9XDMAD",
       "B0D5YC87Z8",
       "B08F7S7JKD",
-      "B07F17PKQD"
+      "B07F17PKQD",
+      "B099PHBHS1"
     ],
     "products": [
       {
@@ -6888,6 +6898,15 @@
         "asin": "B07F17PKQD",
         "title": "Whimsical Christmas Garland for Tree and Party Decor",
         "image": "https://m.media-amazon.com/images/I/7159IJzU+eL._AC_SL1001_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "f3460112-6d38-44ba-b473-d12492a1742b",
+        "asin": "B099PHBHS1",
+        "title": "Whimsical Christmas Garland Ideas with Glass Christmas Tree Ornaments",
+        "image": "https://m.media-amazon.com/images/I/91cxGTCBaEL._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
