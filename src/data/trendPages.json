@@ -6854,7 +6854,8 @@
       "B0D5YC87Z8",
       "B08F7S7JKD",
       "B07F17PKQD",
-      "B099PHBHS1"
+      "B099PHBHS1",
+      "B08VVBDDY9"
     ],
     "products": [
       {
@@ -6907,6 +6908,15 @@
         "asin": "B099PHBHS1",
         "title": "Whimsical Christmas Garland Ideas with Glass Christmas Tree Ornaments",
         "image": "https://m.media-amazon.com/images/I/91cxGTCBaEL._AC_SL1500_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "7649287a-be27-4315-b5f8-8f6cd1bc5cfc",
+        "asin": "B08VVBDDY9",
+        "title": "Whimsical Christmas Garland for a Festive Mantel Display",
+        "image": "https://m.media-amazon.com/images/I/71uanExmN7L._AC_SL1500_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
