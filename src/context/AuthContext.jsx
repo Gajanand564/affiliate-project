@@ -8,7 +8,8 @@ export function AuthProvider({ children }) {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const token = localStorage.getItem("dz_token");
+    let token;
+    try { token = localStorage.getItem("dz_token"); } catch { setLoading(false); return; }
     if (!token) { setLoading(false); return; }
     getMe()
       .then(setUser)

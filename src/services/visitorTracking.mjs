@@ -20,8 +20,9 @@ export function trackingAllowed(path = '') {
   return !(navigator.doNotTrack === '1' || window.doNotTrack === '1');
 }
 
-export function visitorIds(now = Date.now(), storage = typeof window !== 'undefined' ? window.localStorage : null) {
+export function visitorIds(now = Date.now(), storage) {
   try {
+    if (storage === undefined) storage = window.localStorage;
     let visitorId = storage.getItem(VISITOR_KEY);
     if (!/^[a-z0-9]{8,40}$/.test(visitorId || '')) {
       visitorId = randomId('v');

@@ -4,10 +4,10 @@ import { Mail, Menu, X } from "lucide-react";
 import BrandLogo from "./BrandLogo";
 
 const links = [
-  { label: "All Deals", href: "/#deals" },
+  { label: "All finds", href: "/#deals" },
   { label: "Shop our posts", href: "/finds" },
   { label: "Storefront", href: "/storefront" },
-  { label: "Trends", href: "/trends/home-decor-inspo-finds" },
+  { label: "Buying guides", href: "/trends" },
   { label: "Kitchen", href: "/kitchen" },
 ];
 
@@ -44,7 +44,7 @@ export default function Header({ staticRender = false }) {
           <BrandLogo />
           <span>
             <span style={{ display: "block", color: "#023e8a", fontWeight: 900, lineHeight: 1, fontSize: "1.12rem" }}>DealZone</span>
-            <span style={{ display: "block", color: "#467ba4", fontWeight: 650, fontSize: ".68rem", marginTop: 3 }}>Affiliate Deals Hub</span>
+            <span style={{ display: "block", color: "#467ba4", fontWeight: 650, fontSize: ".68rem", marginTop: 3 }}>Home & living</span>
           </span>
         </a>
 
@@ -85,7 +85,7 @@ export default function Header({ staticRender = false }) {
         )}
       </AnimatePresence>
 
-      <style>{`@media(max-width:768px){.desk-nav{display:none!important}.ham-btn{display:grid!important}}`}</style>
+      <style>{`@media(max-width:940px){.desk-nav{display:none!important}.ham-btn{display:grid!important}}`}</style>
     </motion.header>
   );
 }

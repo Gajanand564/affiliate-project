@@ -1,11 +1,10 @@
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect } from "react";
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { AuthProvider } from "./context/AuthContext";
 import PrivateRoute from "./admin/PrivateRoute";
 
 // Public pages
 import Header from "./components/Header";
-import Hero from "./components/Hero";
 import AllDeals from "./components/AllDeals";
 import Footer from "./components/Footer";
 import BackToTop from "./components/BackToTop";
@@ -41,20 +40,11 @@ function PageFallback() {
 // chips, so a route like /kitchen feels like its own dedicated site while
 // reusing the exact same design/backend as the main site.
 function PublicSite({ lockCategory }) {
-  const [activeFilter, setActiveFilter] = useState(lockCategory || "all");
-  const [heroSearch, setHeroSearch] = useState("");
   return (
     <>
       <Header />
       <main>
-        <Hero onSearch={(q) => { setHeroSearch(q); }} />
-        <AllDeals
-          key={`${lockCategory || "all"}:${heroSearch}`}
-          activeFilter={activeFilter}
-          setFilter={lockCategory ? () => {} : setActiveFilter}
-          externalSearch={heroSearch}
-          lockCategory={lockCategory}
-        />
+        <AllDeals key={lockCategory || "all"} lockCategory={lockCategory} />
         <Suspense fallback={null}>
           <Newsletter />
         </Suspense>

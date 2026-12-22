@@ -5,7 +5,8 @@ const BASE = import.meta.env.VITE_API_BASE || "http://localhost:3001/api";
 const api = axios.create({ baseURL: BASE });
 
 api.interceptors.request.use((config) => {
-  const token = localStorage.getItem("dz_token");
+  let token;
+  try { token = localStorage.getItem("dz_token"); } catch { return config; }
   if (token) config.headers.Authorization = `Bearer ${token}`;
   return config;
 });
@@ -13,7 +14,7 @@ api.interceptors.request.use((config) => {
 api.interceptors.response.use(
   (r) => r,
   (err) => {
-    if (err.response?.status === 401) {
+    if (err.response?.status === 401 && window.location.pathname.startsWith('/admin')) {
       localStorage.removeItem("dz_token");
       window.location.href = "/admin/login";
     }
@@ -27,7 +28,7 @@ export const getMe = () => api.get("/auth/me").then((r) => r.data);
 export const changePassword = (currentPassword, newPassword) => api.post("/auth/password", { currentPassword, newPassword }).then((r) => r.data);
 
 // Deals
-export const getDeals = (params) => api.get("/deals", { params }).then((r) => r.data);
+export const getDeals = (params) => api.get("/deals", { params, timeout: 20000 }).then((r) => r.data);
 export const getDealByAsin = (asin) => api.get(`/deals/asin/${asin}`).then((r) => r.data);
 export const getSocialPosts = () => api.get('/social-posts').then((r) => r.data);
 export const createDeal = (data) => api.post("/deals", data).then((r) => r.data);

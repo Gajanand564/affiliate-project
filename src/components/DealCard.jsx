@@ -58,7 +58,7 @@ export default function DealCard({ deal, index = 0, compact = false, isMobile = 
       }}>
         {imgSrc ? (
           <img
-            src={imgSrc}
+            loading="lazy" src={imgSrc}
             alt={deal.title}
             style={{ width: "100%", height: "100%", objectFit: "contain", padding: isCompact ? 8 : 14 }}
             onError={(e) => { e.currentTarget.style.display = "none"; }}
