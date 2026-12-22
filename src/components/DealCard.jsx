@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Star } from "lucide-react";
 import { IMG_BASE } from "../services/api";
 import { sizedImage } from "../services/images.mjs";
-import { attributedHref } from "../services/attribution.mjs";
+import { attributedHref, trackProduct } from "../services/attribution.mjs";
 import { amazonGoHref } from "../services/amazonLinks.mjs";
 
 const categoryLabels = {
@@ -116,6 +116,7 @@ export default function DealCard({ deal, index = 0, compact = false, isMobile = 
           <>
             <a
               href={amazonGoHref(deal.asin, amazonMedium)}
+              onClick={() => trackProduct('affiliate_click', deal)}
               target="_blank"
               rel="noopener noreferrer nofollow sponsored"
               style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 7, width: "100%",
