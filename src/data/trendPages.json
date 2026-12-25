@@ -7227,7 +7227,8 @@
     ],
     "asins": [
       "B07Z531DY5",
-      "B08YJLRHKX"
+      "B08YJLRHKX",
+      "B0BD5WRC85"
     ],
     "products": [
       {
@@ -7244,6 +7245,15 @@
         "asin": "B07Z531DY5",
         "title": "Black Ring Jewellery Tray Organiser Tray for Apartment Keys",
         "image": "https://m.media-amazon.com/images/I/41q2n5gaUZL._AC_SL1000_.jpg",
+        "category": "decor",
+        "rating": 4.5,
+        "reviews": 0
+      },
+      {
+        "id": "21e3506b-a719-4f95-9078-ebedc7e93909",
+        "asin": "B0BD5WRC85",
+        "title": "Ceramic Trinket Tray for Apartment Keys",
+        "image": "https://m.media-amazon.com/images/I/51CZodtvlYL._AC_SL1000_.jpg",
         "category": "decor",
         "rating": 4.5,
         "reviews": 0
